@@ -2,7 +2,7 @@
 
 Ons familiekookboek als website: recepten, feestgerechten met een eigen menu en draaiboek, en een boodschappenlijst.
 
-De site vraagt eerst om het familiewachtwoord. De pagina is daarmee versleuteld; de foto's in `img/` zijn dat niet.
+`index.html` is de openbare website, zonder wachtwoord. Rechtsboven staat een link naar `prive.html`, de familieversie. Die vraagt om het familiewachtwoord en is daarmee versleuteld; de foto's in `img/` zijn dat niet.
 
 Open `index.html` in een browser, of zet GitHub Pages aan (Settings → Pages → branch `main`, map `/`).
 
