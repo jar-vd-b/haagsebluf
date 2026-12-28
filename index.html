@@ -47,6 +47,7 @@ nav .links a.cta{background:var(--sky);color:var(--cocoa);font:800 14px/1 var(--
 nav .n{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:6px;padding:0 6px;border-radius:99px;background:#fff;color:#0a7fb0;font-size:12px}
 nav .prive{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:2px solid var(--orchid);border-radius:999px;color:var(--orchid);font:800 14px/1 var(--head);text-transform:uppercase;text-decoration:none;white-space:nowrap}
 nav .prive:hover{background:var(--blush)}nav .prive svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+@media(max-width:600px){nav .prive{padding:0 11px;font-size:12px}nav .prive svg{display:none}}
 @media(max-width:1220px){nav .wrap{flex-wrap:nowrap;gap:8px}nav .links{margin-left:0;flex:1 1 auto}}
 @media(max-width:600px){.logo img{height:40px}nav .wrap{min-height:58px}}
 </style>
@@ -66,6 +67,10 @@ nav .prive:hover{background:var(--blush)}nav .prive svg{fill:none;stroke:current
     <a class="prive" href="prive.html" title="Privéversie, met wachtwoord"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Privé</a>
   </div>
 </nav>
+<script>
+// Naar dezelfde pagina of hetzelfde recept in de privéversie
+document.querySelector("nav .prive").addEventListener("click",e=>{const h=location.hash;e.currentTarget.href="prive.html"+(h==="#over"||h==="#home"?"":h)});
+</script>
 
 <style>
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:center}
