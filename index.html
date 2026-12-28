@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Haagse Bluf recepten</title>
-<meta name="claude:search" content="Openbaar gezinskookboek als receptensite in tijdschriftstijl, met foto's per gerecht en een pagina per categorie: hoofdgerechten, voorgerechten en salades, desserts, ontbijt en lunch, plus feestmenu's met een draaiboek. Bezoekers zoeken recepten, openen er een met ingrediënten en bereiding. Wit met framboosroze, orchidee, zachtroze en hemelsblauw, bolle letters en ronde pilknoppen.">
+<title>Haagse Bluf</title>
+<meta name="description" content="Haagse Bluf: recepten voor elke dag en voor feestelijke tafels, met duidelijke stappen en tips tegen valkuilen.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Modak&family=Nunito:wght@700;800;900&family=Varela+Round&display=swap">
 <style>
@@ -36,7 +37,7 @@ img{max-width:100%;display:block}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:12px;min-height:68px}
 body.onhome nav .logo{display:none}body.onhome nav .links{margin-left:0;padding-bottom:0}body.onhome nav .wrap{flex-wrap:nowrap}
-.logo img{height:50px;width:auto;margin:6px 0}
+.logo{flex:none}.jump{scrollbar-width:none}.jump::-webkit-scrollbar{display:none}nav .prive{margin-left:auto}.logo img{max-width:none;height:50px;width:auto;margin:6px 0}
 .logo{font:400 clamp(30px,3.6vw,40px)/1 var(--logo);color:var(--orchid);text-decoration:none;letter-spacing:.01em;padding:6px 0;white-space:nowrap}
 nav .links{display:flex;align-items:center;gap:2px;margin-left:auto;scrollbar-width:none}
 nav .links::-webkit-scrollbar{display:none}
@@ -60,10 +61,10 @@ nav .prive:hover{background:var(--blush)}nav .prive svg{fill:none;stroke:current
       <a href="#desserts">Desserts &amp; gebak</a>
       <a href="#ontbijt">Ontbijt</a>
       <a href="#lunch">Lunch</a>
-      <a href="#feestmenus">Feestmenu's</a>
+      <a href="#feestgerechten">Feestgerechten</a>
       <a href="#over">Over</a>
     </div>
-    <a class="prive" href="prive.html" title="Privéversie, met wachtwoord"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Privé</a>
+    <a class="prive" href="prive.html" title="Voor de familie, met wachtwoord"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Privé</a>
   </div>
 </nav>
 <script>
@@ -181,26 +182,18 @@ body:has(.fbar:not([hidden])) #toast{bottom:96px}
       </div>
     </div>
   </header>
-  <section class="today band" id="today">
-    <div class="wrap">
-      <h2 class="th">Menu van vandaag</h2>
-      <p class="sub" id="tsub"></p>
-      <div id="tempty"></div><article class="fm" id="tfull"><div class="fin"><div class="fgrid"><div class="gang" id="tgang"></div><div class="draai"><div class="tbar"><label for="eet">Eten om <input type="time" id="eet" step="300"></label></div><div id="tplan"></div></div></div></div></article>
-      <div class="tact" id="tact"><button class="pill pkl" id="tshop" type="button" hidden>Alles op de boodschappenlijst</button><button class="pill ghost" id="tclr" type="button">Sterren wissen</button></div>
-    </div>
-  </section>
   <main class="band">
     <div class="wrap">
       <div id="homemain">
         <h2 class="sec">Categorieën</h2>
         <div class="tiles" id="tiles"></div>
-        <div class="home2"><h2 class="sec">Favorieten</h2><p class="hint" id="fhint"></p><div class="grid" id="favs"></div></div>
+        <div class="home2"><h2 class="sec">Uitgelicht</h2><div class="grid" id="uit"></div></div>
         <section class="over" id="over">
           <h2 class="sec">Over Haagse Bluf</h2>
           <div class="overcols">
-            <p>Haagse Bluf is ons gezinskookboek. We koken de recepten zelf, aan onze eigen tafel, en houden bij wat werkt: hoe makkelijk het was en hoe het viel bij het gezin en bij vrienden. Zo worden de recepten steeds een beetje beter.</p>
-            <p>We koken gezond, met zoveel mogelijk verse groenten en wat het seizoen biedt, en wisselen af tussen vegetarisch, vlees en vis. Soms zit er iets bijzonders tussen, maar nooit te ingewikkeld: liefst met niet meer dan twee of drie pannen. Sauzen en pittige dingen gaan apart op tafel, zodat de kinderen zelf kiezen.</p>
-            <p>Komt een recept van een ander, dan staat er een link naar het origineel. Recepten met "binnenkort" werken we nog uit.</p>
+            <p>Op Haagse Bluf vind je recepten voor doordeweeks, voor feestdagen en voor alles wat je mag trakteren. Met duidelijke stappen, en met de valkuilen erbij, zodat het de eerste keer al lukt.</p>
+            <p>Verse groenten en het seizoen staan voorop, afgewisseld met vlees, vis en af en toe iets flink zoets. Sauzen en pittige smaken gaan vaak apart op tafel, zodat iedereen zelf kiest.</p>
+            <p>De naam komt van het <a href="#d12">roze schuimtoetje</a> uit Den Haag: een beetje fruit, veel lucht en grote indruk. Is een recept op dat van een ander gebaseerd, dan staat de bron erbij.</p>
           </div>
         </section>
       </div>
@@ -237,6 +230,13 @@ h2.g small{font:400 15px/1 "Varela Round",sans-serif;color:var(--mute);text-tran
 .pic{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:var(--blush)}
 .pic img,.pic svg{width:100%;height:100%;object-fit:cover}
 .code{position:absolute;left:12px;bottom:12px;display:grid;place-items:center;min-width:48px;height:48px;padding:0 10px;border-radius:999px;background:var(--card);color:var(--berry);font:900 16px var(--head);box-shadow:0 4px 14px -6px rgba(0,0,0,.35)}
+.card.nf .pic{background:#f84762}
+.nm{display:flex;align-items:flex-end;width:100%;height:100%;padding:66px 20px 18px;color:#fff;font:900 clamp(22px,6.2vw,28px)/1.06 var(--head);letter-spacing:-.015em;text-wrap:balance}
+.nm span{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;max-height:100%}
+.card.nf .ct{display:none}
+.card.nf .txt{padding-top:12px}
+@media(min-width:600px){.nm{font-size:21px;padding:64px 18px 16px}}
+@media(max-width:600px){.chead h1,.phead h1{font-size:clamp(24px,8vw,38px)!important}}
 .txt{display:grid;gap:4px;padding:14px 18px 18px}
 .lab{font:800 12.5px var(--head);color:var(--orchid);text-transform:uppercase;letter-spacing:.04em}
 .ct{font:800 19px/1.2 var(--head)}
@@ -259,9 +259,6 @@ h2.g small{font:400 15px/1 "Varela Round",sans-serif;color:var(--mute);text-tran
         <p id="cdesc"></p>
         <div class="tools">
           <label class="find" for="cq"><input id="cq" type="search" placeholder="Zoek in deze categorie" autocomplete="off" aria-label="Zoek in deze categorie"></label>
-          <button class="chip" data-only="full" aria-pressed="false">Uitgewerkt</button>
-          <button class="chip" data-only="fav" aria-pressed="false">Favorieten</button>
-          <button class="chip" data-only="link" aria-pressed="false">Met bronlink</button>
         </div>
       </div>
       <div id="cart"></div>
@@ -307,29 +304,6 @@ h2.g small{font:400 15px/1 "Varela Round",sans-serif;color:var(--mute);text-tran
 .note{color:var(--mute);font-size:15px;padding:6px 0 10px}
 .week .note a{color:var(--berry)}
 </style>
-<div id="v-shop" hidden>
-  <header class="phead band"><div class="wrap">
-    <a class="crumb" href="#home">Haagse Bluf</a>
-    <h1>Boodschappenlijst</h1>
-    <p>Kies recepten met de + en hun ingrediënten komen hier. Vink aan wat je al in huis hebt of net hebt gekocht. De kopieerknop pakt alleen wat je nog moet halen. Je lijst blijft bewaard in je eigen browser.</p>
-  </div></header>
-  <main class="band"><div class="wrap">
-    <div class="acts">
-      <button class="btn" id="copy">Kopieer wat nog moet</button>
-      <button class="btn alt" id="hide" aria-pressed="false">Verberg afgevinkt</button>
-      <button class="btn alt" id="clr">Vinkjes wissen</button>
-      <span id="msg" role="status"></span>
-    </div>
-    <div class="sum"><b id="left"></b><div class="meter" aria-hidden="true"><i id="fillbar"></i></div><span id="done"></span></div>
-    <div class="cols one">
-      <div><div class="box week" id="week" hidden></div><div id="shop"></div></div>
-      <div>
-        <div class="box" id="std" hidden></div>
-
-      </div>
-    </div>
-  </div></main>
-</div>
 
 <style>
 table{border-collapse:collapse;width:100%;background:var(--card);border-radius:24px;overflow:hidden}
@@ -340,16 +314,6 @@ th{background:var(--pink);color:var(--berry);font:800 14px var(--head);text-tran
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 16px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--orchid)}.stack td:empty{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-<div id="v-pref" hidden>
-  <header class="phead band"><div class="wrap">
-    <a class="crumb" href="#home">Haagse Bluf</a>
-    <h1>Ingrediëntenvoorkeuren</h1>
-    <p>Wat wel en niet in de smaak valt. Mosterd en andere uitgesproken smaken gaan apart op tafel, zodat iedereen zelf kiest.</p>
-  </div></header>
-  <main class="band"><div class="wrap">
-    <table class="stack"><thead><tr><th>Ingrediënt</th><th>Oordeel</th><th>Wie</th><th>Opmerking</th></tr></thead><tbody id="pref"></tbody></table>
-  </div></main>
-</div>
 
 <style>
 .fm{background:var(--card);border-radius:32px;overflow:hidden;margin-bottom:24px;border:1px solid var(--line)}
@@ -404,10 +368,9 @@ radial-gradient(ellipse at 50% 0%,#3d2419,#1d1613 70%)}
 <div id="v-feest" hidden>
   <header class="phead band"><div class="wrap">
     <a class="crumb" href="#home">Haagse Bluf</a>
-    <h1>Feestmenu's</h1>
-    <p class="flead">Stel je eigen feestmenu samen: tik op de ster bij de gerechten die je wilt maken. Op de hoofdpagina staat je menu dan bij elkaar, met een draaiboek dat terugrekent vanaf je eettijd.</p>
+    <h1>Feestgerechten</h1>
+    <p class="flead">Voor kerst, een verjaardag of gewoon een lange tafel vol mensen.</p>
   </div></header>
-  <div id="fhero"></div>
   <main class="band"><div class="wrap" id="feest"></div></main>
 </div>
 
@@ -442,151 +405,53 @@ footer b{font:400 40px/1 var(--logo);color:#fdbfc8}footer .flogo img{width:clamp
 <footer class="band">
   <div class="wrap">
     <a href="#home" class="flogo"><img src="img/logo-klein.png" alt="Haagse Bluf" width="360" height="246"></a>
-    <span>Een gezinskookboek met recepten die we zelf koken en steeds beter maken. <a href="#over">Over Haagse Bluf</a></span>
+    <span>Recepten voor elke dag en voor feestelijke tafels. <a href="#over">Over Haagse Bluf</a></span>
   </div>
 </footer>
 <div id="dlg" class="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dt">
   <div class="sheet"><button class="x" id="dx" aria-label="Sluiten">×</button><div id="db"></div></div>
 </div>
-<div id="bar" class="bar" hidden><span id="bn"></span><a href="#boodschappen">Naar boodschappen</a></div>
 
-<div id="toast" role="status" aria-live="polite"></div>
 <script>
 {
+/* Openbare website: alleen lezen. Er wordt niets van bezoekers bewaard. */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const CAT={h:"Hoofdgerechten",v:"Voorgerechten & salades",d:"Desserts & gebak",o:"Ontbijt",l:"Lunch"};
 const SLUG={h:"hoofdgerechten",v:"voorgerechten",d:"desserts",o:"ontbijt",l:"lunch"};
-const ORDER=["h","v","d","o","l"];
-const FROM=Object.fromEntries(ORDER.map(k=>[SLUG[k],k]));
-const M="Miljuschka";
 const R=[
-{c:"A1",cat:"h",sub:"AVG (aardappel, vlees, groente)",t:"Kippendijen met honing (en mosterd), zoete aardappel en appelmoes",meta:"Vlees · 4 personen · 45 min · bakplaat + ovenschaal + 1 pan",status:"Eerste keer getest op 23 september 2026",
- ing:["600 g kippendijfilet","2 el honing","1 el grove mosterd (alleen voor de helft)","3 el olijfolie","Paar takjes tijm (of 1 tl gedroogd)","2 zoete aardappels, in blokjes","1 rode ui, in parten","400 g broccoli of sperziebonen","1 pot appelmoes (of zelf: 4 appels, geschild en in blokjes, 10 min zacht koken met een scheutje water, grof prakken)"],
- steps:["Oven op 200 °C. Zoete aardappel en ui met 2 el olie, tijm, peper en zout op de bakplaat, 35 min roosteren (halverwege omscheppen).","Verdeel de kip over twee kommen. Kom 1: 1 el honing + ½ el olie. Kom 2: 1 el honing + 1 el mosterd + ½ el olie. Beide met peper en zout.","Leg de kip in de ovenschaal, mosterdkip aan één kant. Na 10 min bij de aardappels in de oven, 25 min tot gaar en goudbruin.","Kook of stoom de broccoli of sperziebonen 4–5 min.","Serveer alles apart op tafel: kip met en zonder mosterd, zoete aardappel, groente en appelmoes. Iedereen kiest zelf."],
- fb:["Gemak: nog in te vullen","Succes gezin: nog in te vullen","Volgende keer anders: nog in te vullen"]},
-{c:"A2",cat:"h",sub:"AVG (aardappel, vlees, groente)",t:"Witlofschotel",ing:["Kruimige aardappels","Witlof","Ham","Smeltkaas"]},
-{"c":"A3","cat":"h","sub":"AVG (aardappel, vlees, groente)","t":"Echte oma-gehaktballen","d":"Met witbrood, kruiden en worcestersaus","meta":"Vlees · 4 personen · 40 min · 1 braadpan","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["500 g half-om-halfgehakt","2 (oude) witte boterhammen, het kruim","1 ei","Scheutje worcestersaus","Groene kruiden: rozemarijn, tijm, oregano of gehaktkruiden","Optioneel: 1 ui, fijngesneden","± ½ tl zout, peper","± 40 g boter, om in te bakken"],"steps":["Kruimel het brood boven een kom. Meng met het gehakt, ei, worcestersaus, kruiden, zout, peper en eventueel de ui en kneed kort door elkaar.","Draai er met natte handen 4 grote of 8 kleine ballen van.","Bak ze in ± 8 min rondom bruin in hete boter.","Draai het vuur laag, doe een scheutje water in de pan en laat met het deksel schuin erop gaar worden: ± 20 min voor grote en 10–12 min voor kleine ballen. Van binnen mogen ze niet meer roze zijn."],"pit":["Kneed niet te lang, dan worden de ballen stevig in plaats van mals."]},
-{c:"W1",cat:"h",sub:"Wraps, burgers & broodjes",t:"Sticky kip-wraps met geroosterde biet en courgette",meta:"Vlees · 4–5 personen · 40 min · bakplaat + koekenpan",status:"Gezinsfavoriet",fav:1,
- ing:["500–600 g kippendijfilet","3–4 gekookte bietjes","2 courgettes","1 rode ui","4–5 grote wraps","1 el honing, 2 el sojasaus","1 tl komijn, 1 tl paprikapoeder","Olijfolie, peper en zout","250 g Griekse yoghurt, 1 citroen, 1 teen knoflook","Flinke hand verse munt","Handje rode besjes (of granaatappelpitjes)","Optioneel: feta"],
- steps:["Oven op 220 °C. Biet, courgette en ui in grove stukken met olie, komijn, ½ tl paprikapoeder, peper en zout, 25 min roosteren.","Meng de kip met honing, sojasaus, ½ tl paprikapoeder en een scheut olie. Rondom bruin bakken, dan op middelhoog vuur gaar en sticky laten worden.","Yoghurtsaus: yoghurt met rasp en sap van ½ citroen, geraspte knoflook, zout en veel fijngesneden munt.","Wraps kort opwarmen in de droge pan.","Alles apart op tafel met rode besjes en eventueel feta. Iedereen vult zelf; voor de kinderen wat kip en courgette apart zonder saus."],
- tip:"Variatie volwassenen: chilivlokken of harissa door de kip.",
- fb:["Gemak: goed te doen","Succes gezin: groot succes","Volgende keer anders: nog in te vullen"]},
-{c:"W2",cat:"h",sub:"Wraps, burgers & broodjes",t:"Krokante kip-wraps met rodekool-appelsalade en limoen-muntyoghurt",meta:"Vlees · 4 personen · 35 min · 1 bakplaat",status:"Nog niet getest",
- ing:["500 g kipfilet, in repen","2 el bloem, 1 ei, 60 g panko, 1 tl paprikapoeder","2 el olijfolie","8 volkoren wraps","¼ rode kool, heel fijn gesneden","1 appel en 1 wortel, geraspt","1 limoen, 1 tl honing","150 g Griekse yoghurt + 2 el mayonaise","Handje verse munt of koriander","1 avocado, ½ komkommer"],
- steps:["Oven op 220 °C. Meng panko met paprikapoeder, olie en zout. Kip door bloem, ei en panko halen, op de bakplaat 15–18 min goudbruin en gaar bakken (halverwege keren).","Salade: rode kool, appel en wortel met sap van ½ limoen, honing en snufje zout even laten staan.","Saus: yoghurt, mayo, limoenrasp, rest van het sap en fijngesneden munt.","Avocado en komkommer in plakjes. Wraps kort opwarmen.","Alles apart op tafel, iedereen vult zelf."],
- tip:"Variatie volwassenen: sriracha of chilivlokken door de saus.",
- fb:["Gemak: nog in te vullen","Succes gezin: nog in te vullen","Volgende keer anders: nog in te vullen"]},
-{c:"W3",cat:"h",sub:"Wraps, burgers & broodjes",t:"Hamburgers"},
-{c:"P1",cat:"h",sub:"Pasta & Italiaans",t:"Italiaanse avond met ciabatta"},
-{c:"P2",cat:"h",sub:"Pasta & Italiaans",t:"Gnocchi caprese",src:[M,"https://miljuschka.nl/gnocchi-caprese-een-lekker-zomers-pastagerecht/"]},
-{c:"P3",cat:"h",sub:"Pasta & Italiaans",t:"Lemon garlic butter pasta",src:["Skinny Spatula","https://skinnyspatula.com/lemon-butter-garlic-pasta-sauce-pasta-al-limone/"]},
-{"c":"P4","cat":"h","sub":"Pasta & Italiaans","t":"Penne met spekjes, ei en tomaatjes","d":"Met ei, kookroom en basilicum","meta":"Vlees · 4 personen · 25 min · koekenpan + pastapan","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["± 400 g penne","± 200 g spekjes (of varkens-chipolataworstjes)","± 250 g cherrytomaatjes","2 eieren","± 100 ml kookroom (flinke scheut, Blue Band met de paarse dop)","1 teen knoflook","Handje basilicumblaadjes","Peper en zout"],"steps":["Kook de penne volgens het pak.","Bak ondertussen de spekjes uit, of bak de worstjes gaar en snijd ze in stukjes. Halveer de tomaatjes.","Klop de eieren los met de kookroom, de geperste knoflook, peper en zout.","Giet de pasta af en doe hem terug in de pan. Mix, spekjes of worst en tomaatjes erbij.","Verwarm nog maximaal 5 min op laag vuur en blijf roeren, tot er kleine roerei-achtige stukjes aan de pasta zitten.","Basilicum erop en meteen eten."],"pit":["Niet langer dan 5 min verwarmen, anders wordt het smotsig."]},
-{c:"R1",cat:"h",sub:"Rijst, noedels & Aziatisch",t:"Kip met rijst of mie"},
-{c:"R2",cat:"h",sub:"Rijst, noedels & Aziatisch",t:"Poke bowl"},
-{c:"R3",cat:"h",sub:"Rijst, noedels & Aziatisch",t:"Curry",d:"Thaise rode curry van Nina Pierson",src:[M,"https://miljuschka.nl/thaise-rode-curry-nina-pierson/"]},
-{c:"R4",cat:"h",sub:"Rijst, noedels & Aziatisch",t:"Kip yakitori",ing:["400 g biologische kipstukjes","2 biologische wortels","1 broccoli","Eventueel bosui (wordt meestal niet gegeten)","300 g jasmijnrijst","Knoflook, sesamzaadjes, sojasaus","Zoute Aziatische saus (eenmalig kopen)"]},
-{c:"T1",cat:"h",sub:"Uit de oven",t:"Plaattaart"},
-{c:"T2",cat:"h",sub:"Uit de oven",t:"Gezonde traybake met zalm",src:[M,"https://miljuschka.nl/gezonde-traybake-met-zalm/"]},
-{"c":"T3","cat":"h","sub":"Uit de oven","t":"Kabeljauw uit de oven met mozzarella en tomaatjes","d":"Alles in één ovenschaal","meta":"Vis · 4 personen · 10 min + 20 min oven · 1 ovenschaal","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["± 600 g kabeljauwfilet","± 2 bollen mozzarella, in plakken","± 300 g cherrytomaatjes","Handje basilicumblaadjes","Olijfolie, peper en zout"],"steps":["Oven op 220 °C. Dep de vis droog en laat de mozzarella goed uitlekken.","Leg de kabeljauw in een ovenschaal met olijfolie, peper en zout. Verdeel de tomaatjes en de mozzarella erover.","Zet in de oven en kijk na 15 min. De vis is klaar als hij in het dikste deel makkelijk uit elkaar valt.","Leg de basilicum erop en serveer."],"pit":["In het boekje staat 30–35 min op 220 °C. Dat is lang voor losse filets, die worden dan droog. Alleen bij een groot, dik stuk of een volle, diepe schaal heb je die tijd nodig."],"tip":"Lekker met broccoli en aardappeltjes."},
-{"c":"T4","cat":"h","sub":"Uit de oven","t":"Kip cranberry met rozemarijn","d":"Kun je hoge ogen mee gooien","meta":"Vlees · 4 personen · 10 min + 30 min oven · 1 ovenschaal","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["± 600 g kipfilet, gehalveerd","1 pot cranberrycompote","± 125 ml kookroom (half flesje, Blue Band met de paarse dop)","Paar takjes rozemarijn","Peper en zout"],"steps":["Oven op 220 °C. Meng de cranberrycompote en de kookroom in een ovenschaal tot een gladde saus.","Leg de halve kipfilets erin en bestrooi met peper en zout. Prik in elk stuk een takje rozemarijn.","Bak ± 30 min, tot de kip gaar is: 75 °C in het midden, of geen roze meer als je hem doorsnijdt. Kijk bij dunne stukken na 20 min."],"tip":"Lekker met aardappeltjes of pasta en broccoli of spruitjes."},
-{c:"B1",cat:"h",sub:"Bijgerechten",t:"Aardappeltjes uit de oven",d:"Met knoflook, tijm, rozemarijn en eendenvet",src:[M,"https://miljuschka.nl/de-perfecte-gebakken-aardappeltjes/"]},
-{c:"B2",cat:"h",sub:"Bijgerechten",t:"Pronkbonen of boontjes",d:"Gesneden met nootmuskaat, of gemengd met tomaat en knoflook",src:["Jessica Koomen","https://jessicakoomen.nl/pronkbonen-zaaien-verzorgen-en-oogsten/"]},
-{c:"B3",cat:"h",sub:"Bijgerechten",t:"Smashed broccoli"},
-{c:"B4",cat:"h",sub:"Bijgerechten",t:"Bladerdeegquiche met courgette",src:[M,"https://miljuschka.nl/bladerdeegquiche-met-courgette/"]},
-{c:"B5",cat:"h",sub:"Bijgerechten",t:"Aardappel-kruidenbroodkrans",d:"Donna Hay"},
-{c:"B6",cat:"h",sub:"Bijgerechten",t:"Aardappelgratin met tijm en knoflook",meta:"Vegetarisch · 8 personen · 15 min + 60 min oven · steelpan + ovenschaal",status:"Succes, kerstdiner 22 december 2026",
- ing:["1,5 kg vastkokende aardappels, in dunne plakjes","400 ml room, of half room en half melk","2 tenen knoflook, paar takjes tijm","Nootmuskaat, peper en zout, klontje boter"],
- steps:["Oven op 180 °C. Breng room, knoflook en tijm net aan de kook.","Leg de plakjes dakpansgewijs in een ingevette ovenschaal, met peper, zout en nootmuskaat. Giet de room erover.","Bak 60 min tot goudbruin en een mes er zacht in gaat."],
- tip:"Vooruit: kan eerder de oven in. Afdekken met folie en vlak voor het eten 15 min terug in de oven om op te warmen."},
-{c:"B7",cat:"h",sub:"Bijgerechten",t:"Gekleurde worteltjes uit de oven",meta:"Vegetarisch · 8 personen · 5 min + 25–30 min oven · bakplaat",status:"Succes, kerstdiner 22 december 2026",
- ing:["± 750 g gekleurde worteltjes","2 el olijfolie, 1 el honing, paar takjes tijm, zout","Optioneel: rasp van een (bloed)sinaasappel"],
- steps:["Halveer de worteltjes in de lengte en meng met olie, honing, tijm en zout.","25–30 min op 200 °C, bijvoorbeeld mee met het vlees.","Eventueel sinaasappelrasp erover."]},
-{c:"B8",cat:"h",sub:"Bijgerechten",t:"Haricots verts met boter en amandel",meta:"Vegetarisch · 8 personen · 10 min · 1 pan",status:"Succes, kerstdiner 22 december 2026",
- ing:["500 g haricots verts","Klontje boter, rasp van ½ citroen","30 g amandelschaafsel of pistache, geroosterd"],
- steps:["Kook de boontjes 4 min.","Schep om met boter, citroenrasp en de noten."]},
-{c:"F1",cat:"h",sub:"Feest- & kerstgerechten",t:"Sinterklaas-stoofvlees",src:[M,"https://miljuschka.nl/sinterklaas-stoofvlees/"]},
-{c:"F2",cat:"h",sub:"Feest- & kerstgerechten",t:"Beef Wellington",meta:"8 personen · ± 1 uur werk + 30 min oven · braadpan + steelpannetje + bakplaat",status:"Groot succes, kerstdiner 22 december 2026",src:["Allerhande (werkwijze)","https://www.ah.be/allerhande/recept/R-R1202014/beef-wellington-in-croissantdeeg-met-gouden-gluhweinjus"],
- ing:["700 g ossenhaas, middenstuk (ruim genoeg voor 8)","500 g kastanjechampignons, 2 sjalotten, 2 tenen knoflook, paar takjes tijm","20 g gedroogde porcini + 150 ml rode wijn of port","40 g boter (voor het vlees en de champignons)","4 plakken parmaham","Rasp van 1 citroen","1–2 rollen vers roomboterbladerdeeg","1 eidooier (over van de pavlova)","## Saus","150 ml rode wijn of port","400 ml runderfond","1 sinaasappel, in plakken","Paar takjes tijm, 2–3 tl kaneel","Peper en zout","25 g koude boter"],
- steps:["Dep het vlees droog, peper en zout. Bak het in de braadpan rondom 1–2 min bruin in hete, schuimende boter, niet gaar. Laten afkoelen, pan bewaren.","Breng de wijn of port aan de kook in een steelpannetje en laat de porcini er 10 min in weken. Knijp ze uit en hak ze fijn. Hak champignons, sjalot en knoflook fijn in de keukenmachine. Bak alles samen in de braadpan in de boter met tijm 10 min, tot al het vocht weg is. Laten afkoelen.","Smeer het afgekoelde vlees in met de citroenrasp. Leg de parmaham iets overlappend op vershoudfolie, smeer de champignons erover, leg het vlees erop en rol strak op. Minstens 20 min in de vriezer, of tot de volgende dag in de koelkast.","Saus: doe de port of rode wijn in de braadpan waarin het vlees en de champignons met sjalot zijn gebakken. Voeg de fond, de sinaasappelplakken, tijm en kaneel toe en breng op smaak met peper en zout. Laat inkoken tot ± 250 ml, zeef en zet apart.","Oven op 200 °C. Leg de rollen deeg iets overlappend tot ± 30 × 40 cm en druk de naad aan. Vlees zonder folie in het midden, deeg eromheen vouwen, naad onder. Bestrijk met eidooier en kerf licht in.","Bak ± 30 min tot goudbruin en de kern 50 °C is. Dek af met aluminiumfolie en laat ± 15 min rusten. Warm intussen de saus op en klop vlak voor het serveren de koude boter erdoor. Snijd in dikke plakken. Saus los op tafel."],
- tip:"Vooruit werken: stap 1 t/m 4 kunnen de dag ervoor. Het vlees in bladerdeeg kan 's middags al klaar in de koelkast.",
- fb:["Succes: geweldig (kerstdiner, 8 personen)","Kerntemperatuur: na 30 min op 200 °C was de kern 50 °C. Daarna afgedekt met aluminiumfolie: perfect.","Volgende keer anders: nog in te vullen"]},
-{c:"F3",cat:"h",sub:"Feest- & kerstgerechten",t:"Kalkoen-Wellington met wortel, vijg en abrikoos",photos:[{src:"img/f3-kalkoen.jpg",cap:"Versierd met sterren en rendieren van bladerdeeg, met puree, haricots verts en roodlofsalade"}],meta:"Vlees · 10 personen (5 volwassenen, 5 kinderen) · 45 min werk + koelen + 80 min oven · koekenpan + steelpan + bakplaat",status:"Succes, tweede kerstdag 26 december 2026",
- ing:["## Vlees","800 g kalkoenfilet, in één stuk","Klontje boter, peper en zout","± 8 plakken parmaham","2 rollen vers roomboterbladerdeeg","1 eidooier","## Wortellaag","300 g wortel, fijn geraspt (fijne kant van de rasp)","1 sjalot, fijn gesnipperd","Klontje boter, paar takjes tijm","1–2 el balsamicoazijn (of een scheut rode wijn)","5 zachte gedroogde abrikozen, in kleine stukjes","2–3 el vijgenjam","## Abrikozensaus","10 el abrikozenjam, 200 ml kippenfond, 1 el citroensap","1 kaneelstokje","Optioneel voor de volwassenen: 150 ml rode wijn"],
- steps:["Dep de kalkoen droog, peper en zout. Bak hem in de koekenpan in boter rondom bruin (± 5 min), niet gaar. Laten afkoelen.","Wortellaag: fruit de sjalot 3 min in boter en bak de fijn geraspte wortel met tijm 5 min mee. Blus af met balsamico (of rode wijn) en laat inkoken tot er geen vocht meer in de pan staat. Roer abrikoos en vijgenjam erdoor: plakkerig, niet nat. Peper en zout, helemaal laten afkoelen.","Leg de parmaham iets overlappend op vershoudfolie en smeer er een dun laagje wortel over. Kalkoen erop en strak oprollen in de folie. Minstens 20 min in de vriezer of tot 12 uur in de koelkast: dan blijft hij stevig en wordt het deeg niet zompig.","Abrikozensaus: verwarm de jam met fond, citroensap en het kaneelstokje en laat 5 min zacht trekken. Schep de helft eruit voor de kinderen. Giet de rode wijn bij de rest en laat 10 min inkoken tot een dunne stroop. Los op tafel, vlak voor het eten opwarmen.","Oven op 200 °C. Leg de rollen deeg iets overlappend en druk de naad aan. Haal de folie eraf, leg de rol in het midden en rol het geheel strak in het bladerdeeg, naad onder. Steek uit de deegresten vormpjes (sterren, blaadjes) en versier de Wellington ermee; een likje eidooier eronder houdt ze op hun plek. Bestrijk alles met eidooier en prik een klein gaatje voor de stoom.","Bak 20 min op 200 °C. Zet de oven dan op 170 °C en bak nog maximaal 1 uur, tot de kern in het dikste stuk 72 °C is (vleesthermometer).","Laat 10–15 min rusten onder losse aluminiumfolie; de kern loopt dan op tot ± 75 °C. Snijd met een scherp kartelmes in dikke plakken."],
- pit:["Wortel fijn raspen en dun uitsmeren: met grof geraspte wortel en een dikke laag valt de Wellington uit elkaar.","Rol twee keer strak op: eerst in de folie, daarna in het bladerdeeg. Losjes gerold valt hij bij het snijden uit elkaar.","Wortellaag droog en helemaal koud, anders wordt het deeg slap.","Niet overslaan: de vriezer of 12 uur koelkast, anders wordt hij zompig.","Na 20 min op 200 °C is de kern nog lang niet gaar: reken op 20 min op 200 °C plus tot 1 uur op 170 °C.","Wijn kookt niet helemaal alcoholvrij in: de saus met wijn is voor de volwassenen."],
- fb:["Succes bij de volwassenen en de oudere kinderen, iets minder bij de jongsten (tweede kerstdag 2026, 10 personen)","Viel erg uit elkaar: volgende keer een dunner laagje fijn geraspte wortel","Oventijd: 20 min op 200 °C en daarna nog maximaal 1 uur op 170 °C","Volgende keer: wortellaag iets plakkeriger met de vijgenjam erdoor, zonder dat het nat wordt"],
- tip:"Lekker met aardappel-Parmezaanpuree en haricots verts (Bijgerechten). Voor de jongsten: een plak met weinig wortel en het abrikozensausje zonder wijn."},
-{c:"V1",cat:"v",sub:"Voorgerechten",t:"Gazpacho"},
-{"c":"V11","cat":"v","sub":"Voorgerechten","t":"Broccolisoep van de tandarts","d":"Romig, met kruidenkaas en gerookte kip","meta":"Vlees · ± 3–4 personen · 35 min · 1 pan + staafmixer","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["1 broccoli","1 pakje wittewijnsaus (of een klein scheutje witte wijn)","½ pakje MonChou of blanco roomkaas (of culinaire room)","½ pakje kruidenkaas, Paturain of Boursin","± 200 g gerookte of gebraden kipfilet, in dikke plakken van de slager (of gerookte kip van AH)","Peper en zout"],"steps":["Snijd de broccoli in stukken, de steel mag mee, en kook in 15–20 min zacht.","Giet af en vang het kookvocht op. Pureer de broccoli met de staafmixer of in de blender.","Maak de wittewijnsaus aan met kookvocht of water: neem 2 keer zoveel vocht als op het pakje staat. Roer door de broccolipuree. Zonder pakje: een klein scheutje witte wijn en kookvocht tot de soep de dikte heeft die je wilt.","Roer de MonChou erdoor voor het romige en de kruidenkaas voor een pittig smaakje.","Snijd de kip in blokjes, doe alles bij elkaar en warm de soep zachtjes op. Proef pas dan op peper en zout: kaas en kip zijn al zout."],"pit":["Na de kaas niet meer hard laten koken, dan kan de soep schiften.","Eten er kinderen mee? Laat de witte wijn weg."],"tip":"Volgens het boekje perfect als je brak of ziek bent, of als je net je verstandskiezen hebt laten trekken. Vegetarisch: laat de kip weg."},
-{c:"V2",cat:"v",sub:"Voorgerechten",t:"Cantaloupe meloen met parmaham"},
-{c:"V3",cat:"v",sub:"Voorgerechten",t:"Bruschetta",d:"Stokbrood met olijfolie, knoflook en eventueel geperste tomaat uit de oven"},
-{c:"V4",cat:"v",sub:"Salades",t:"Zomersalade met aardbeien en burrata",src:["Uit Paulines keuken","https://uitpaulineskeuken.nl/recept/zomersalade-met-aardbeien-en-burrata"]},
-{"c":"V5","cat":"v","sub":"Salades","t":"Watermeloensalade met feta en munt","meta":"Vegetarisch · voorgerecht · 4 personen · 10 min · geen pan","status":"Uit een oud tijdschriftknipsel","ing":["1 part watermeloen","200 g feta","3 takjes munt","3 el olijfolie extra vierge","Peper"],"steps":["Haal de pitten uit de meloen, snijd het vruchtvlees van de schil en dan in stukjes. Snijd de feta in blokjes.","Leg de meloen op een schaal met de feta erover.","Snijd de muntblaadjes in dunne reepjes en strooi ze erover. Maak af met peper en de olijfolie."],"tip":"Munt over? Lekker bij aardbeien, of voor verse muntthee."},
-{c:"V6",cat:"v",sub:"Salades",t:"Salade Hein",d:"Veldsla, rode ui, goede mozzarella, appel, mango, nectarine of perzik, tomaat, komkommer, Schwarzwälder Schinken of gerookte kip, met een simpele balsamicodressing",
- ing:["Veldsla","Rode ui","Goede mozzarella","Appel","Mango, nectarine of perzik","Tomaat","Komkommer","Schwarzwälder Schinken of gerookte kip","Balsamico en olijfolie voor de dressing"]},
-{c:"V7",cat:"h",sub:"Bijgerechten",t:"Roodlofsalade met sinaasappel en pistache",meta:"Vegetarisch · 8 personen · 10 min · geen pan",status:"Succes, kerstdiner 22 december 2026 (bij de beef Wellington)",
- ing:["2–3 struikjes roodlof, blaadjes los","2 sinaasappels, in partjes","Handje pistache","Dressing: 3 el olijfolie, sap van ½ citroen, 1 tl honing, zout"],
- steps:["Roodlof en sinaasappel op een schaal, pistache erover.","Dressing apart in een potje en pas vlak voor het eten erover. Honing en sinaasappel halen het bittere eraf."]},
-{"c":"V12","cat":"v","sub":"Salades","t":"Peren-druivensalade met kaas","d":"Met romige saus en geroosterde amandelen","meta":"Vegetarisch · ± 8 personen als hapje · 20 min · koekenpan","status":"Nog niet getest · uit het oude receptenboekje","ing":["4 peren","Verse druiven (of 1 blikje)","200 g jonge kaas","1 dl mayonaise of yogonaise","1 el citroensap","125 ml slagroom","1 zakje geschaafde amandelen","Peper en zout"],"steps":["Rooster de amandelen goudbruin in een droge koekenpan en laat ze afkoelen.","Snijd de peren en de kaas in kleine stukjes. Was de druiven en halveer grote druiven.","Klop de slagroom lobbig en meng met de mayonaise of yogonaise. Voeg het citroensap toe en breng op smaak met zout en peper.","Meng de saus met de peren, kaas en druiven en doe alles over in een mooie schaal.","Strooi de amandelen er vlak voor het serveren over, dan blijven ze knapperig."],"pit":["Voor kinderen tot ongeveer 5 jaar: snijd de druiven in de lengte in vieren, vanwege verslikken."],"tip":"Heerlijk als hapje bij feesten en partijen. De amandelen en de saus kun je vooraf klaarzetten."},
-{c:"D1",cat:"d",sub:"Toetjes",t:"Muntsuiker met limoenrasp"},
-{c:"D2",cat:"d",sub:"Toetjes",t:"Mango sticky rice"},
-{c:"D3",cat:"d",sub:"Toetjes",t:"Vermout-roséjelly met rood fruit",src:["Delicious","https://deliciousmagazine.nl/recepten/vermout-rosejelly-met-rood-fruit/"]},
-{c:"D4",cat:"d",sub:"Toetjes",t:"Passievrucht-cheesecake in een glas",src:["The answer is food","http://theanswerisfood.com/nagerecht-kerst-passievrucht-cheesecake-in-een-glas/"]},
-{c:"D5",cat:"d",sub:"Toetjes",t:"Mango-passievrucht cheesecake-trifle",src:["Food by Sann","https://foodbysann.com/recipe/mango-passievrucht-cheesecake-trifle/"]},
-{c:"D7",cat:"d",sub:"Toetjes",t:"Kaneelpavlova met pralineroom en verse vijgen",meta:"Ottolenghi & Helen Goh (Sweet) · 10–12 personen · herfst, vijgenseizoen",status:"Groot succes (running dinner okt 2026, kerstdiner 22 dec 2026)",fav:1,src:["Ottolenghi","https://ottolenghi.co.uk/pages/recipes/cinnamon-pavlova-praline-cream-fresh-figs"],
- ing:["## Meringue (getest)","5 eiwitten","100 g witte basterdsuiker","100 g bruine basterdsuiker","1½ tl kaneel","1 tl witte-wijnazijn (of citroensap)","Snufje zout","## Pralineroom (iets minder dan origineel)","50 g amandelschaafsel","80 g fijne kristalsuiker","2 el water","150 ml slagroom","300 g mascarpone","## Afwerking","50 g pure chocolade (70%), fijngehakt","600 g verse vijgen in plakken van 1 cm","3 el honing","20 g amandelschaafsel of gehakte pistache","Kerstversie: frambozen en muntblaadjes met eetbare goudspray"],
- photos:[{src:"img/d7-moody.jpg",cap:"Met chocoladestrepen, amandelschaafsel en eetbare bloemen, in donkere kookboekstijl"},{src:"img/d7-kerstdiner.jpg",cap:"Kerstdiner 22 december 2026: met frambozen en munt met goudspray"}],
- steps:["Rooster alle 70 g amandelen 7–8 min op 170 °C; verdeel in 20 g en 50 g.","Oven naar 120 °C. Teken een cirkel van 23 cm op bakpapier en draai het om.","Verwarm eiwit, suikers en azijn 4 min au bain-marie (klein laagje water, kom raakt het water niet) en roer met de garde tot de suiker is opgelost. Vervang het warme water door koud water, zet de kom erin en klop 5–7 min met de handmixer op hoog tot koud, stijf en glanzend. Kaneel en zout erdoor. Tip: met 3 eiwitten en 225 g suiker bleef hij te slap.","Strijk uit als nest met hogere randen. Bak 3 uur, laat ±2 uur afkoelen in de uitgezette oven.","Smelt de chocolade en bestrijk voorzichtig alleen de binnenkant van het nest. ±2 uur laten opstijven.","Kook suiker en water tot donkergouden karamel. Niet roeren, anders kristalliseert het: alleen de pan zwenken. Giet over de 50 g amandelen, laat hard worden en maal fijn.","Klop room en mascarpone ±1 min stijf (niet langer, anders schift het). Schep de praline er pas op het allerlaatste moment door, vlak voor het vullen: dan blijft hij knapperig.","Vlak voor serveren: room in het nest, vijgen erop, honing verwarmen met de 20 g noten en erover sprenkelen."],
- fb:["Kerstdiner 22 december 2026: lekker","Praline pas op het laatste moment door de room scheppen, voor een knapperig effect","Volgende keer: de room luchtiger maken. Idee: klop de slagroom eerst apart lobbig en spatel de mascarpone er daarna voorzichtig door, of neem meer slagroom en minder mascarpone (bijvoorbeeld 250 ml slagroom en 200 g mascarpone)"],
- pit:["Basterdsuiker maakt het schuim slapper, want die suiker houdt meer vocht vast. Op 22 december 2026 bleef de meringue met 4 eiwitten vla-achtig, met een 5e eiwit lukte het. Met basterdsuiker dus 5 eiwitten. Met fijne kristalsuiker en gewone bruine suiker zijn 4 genoeg.","Te veel suiker per eiwit: met 3 eiwitten en 225 g suiker bleef hij te slap.","Lang genoeg kloppen: zet de kom in koud water en klop op hoog tot de kom helemaal koud is, soms 10 minuten of langer.","Azijn of citroensap aan het begin, bij het eiwit en de suikers. Zout pas aan het eind, met de kaneel.","Schone, vetvrije kom, zonder een spoortje eigeel.","Eiwit niet te heet laten worden: maximaal 4 minuten au bain-marie, de kom mag het water niet raken.","Redden als het vla-achtig blijft: klop 1 extra eiwit apart tot zachte pieken en klop het er lepel voor lepel door.","Karamel voor de praline: niet roeren, alleen de pan zwenken.","Pralineroom: niet langer dan ongeveer 1 minuut kloppen, anders schift hij."],
- tip:"Planning: meringue tot 3 dagen vooraf (losjes in folie), gemalen praline tot een week in een afgesloten pot (niet in de koelkast). Chocolade op de ochtend zelf. Room (nog zonder praline) op de dag zelf kloppen, tot een paar uur vooraf in de koelkast. Pas vlak voor serveren vullen."},
-{c:"D8",cat:"d",sub:"Toetjes",t:"Pavlova met stoofpeertjes, bloedsinaasappel en granaatappel",meta:"Naar Pien Wekking · 8–10 personen · meringue daags ervoor, 10 min afmaken · bakplaat",status:"Succes, tweede kerstdag 26 december 2026",src:["Pien Wekking (LINDA.)","https://www.linda.nl/meiden/recept-pien-wekking-linda-meiden-kerst/"],
- ing:["## Meringue","5 eiwitten","1 potje stoofpeersuiker (200 g, bijvoorbeeld van AH)","1 tl witte-wijnazijn, 1 tl maïzena","## Room","250 ml slagroom","1 el suiker, ½ tl vanille-extract (of het merg van ½ vanillestokje)","Rasp van ½ citroen","## Erop","3 stoofpeertjes, gestoofd (zelf gestoofd met rood sap, suiker, kaneel en sinaasappelschil)","2–3 bloedsinaasappels, in partjes","Pitjes van 1 granaatappel","## Praline en goud","50 g amandelschaafsel, 80 g fijne kristalsuiker, 2 el water","Eetbare goudspray"],
- steps:["Daags ervoor: oven op 120 °C. Klop het eiwit met de azijn stijf in een schone, vetvrije kom. Voeg de stoofpeersuiker lepel voor lepel toe en klop tot het schuim stijf en glanzend is. Spatel de maïzena erdoor.","Daags ervoor: strijk uit tot een nest van ± 26 cm op bakpapier. Bak 1¾ uur en laat afkoelen in de uitgezette oven. Luchtdicht bewaren, niet in de koelkast.","Praline (kan daags ervoor): rooster het amandelschaafsel in een droge pan. Verwarm suiker en water tot goudbruine karamel; niet roeren, alleen de pan zwenken. Amandelen erdoor, uitspreiden op bakpapier en hard laten worden. Grof hakken en luchtdicht bewaren.","Snijd de stoofpeertjes in plakjes of partjes en laat ze uitlekken. Snijd de bloedsinaasappels in partjes.","Vlak voor het toetje: klop de slagroom met suiker, vanille en citroenrasp lobbig. In het nest, dan peer, bloedsinaasappel en granaatappel erop. Strooi de praline erover en geef er een wolkje goudspray over. Meteen serveren."],
- pit:["Azijn meteen bij het begin, in een schone, vetvrije kom.","5 eiwitten op een potje stoofpeersuiker (200 g) geeft een stevig schuim; met minder eiwit bleef het vla-achtig.","Pas vlak voor het serveren vullen, anders wordt de meringue zacht.","Praline pas op het laatst erover, dan blijft hij knapperig."],
- fb:["Super lekker (tweede kerstdag 2026, 8–10 personen)","Suiker, vanille en citroen in de room gingen op gevoel; hier staan de gebruikelijke verhoudingen"],
- tip:"Stoof de peertjes mee met een grotere portie: 3 peertjes zijn genoeg voor deze pavlova."},
-{"c":"D12","cat":"d","sub":"Toetjes","t":"Haagse bluf","d":"Het roze schuimtoetje waar dit kookboek naar heet","meta":"Vegetarisch · 4 personen · 10 min · mixer","status":"Uit het oude receptenboekje","ing":["2 heel verse eiwitten","2 dl bessensap of aanmaaklimonade (roze!)","70 g suiker","Biscuitjes, voor erbij"],"steps":["Doe het eiwit, het sap en de suiker in één grote, schone en vetvrije kom.","Klop vlak voor het eten met de mixer stijf, tot een luchtig roze schuim. Neem de tijd, het duurt een paar minuten.","Schep in glazen en eet meteen op, met biscuitjes."],"pit":["Pas op het laatste moment kloppen: het schuim zakt snel in.","Het ei blijft rauw: neem heel verse eieren, maak het op de dag zelf en bewaar het koud. Niet voor zwangeren of mensen met verminderde weerstand.","Neem een ruime kom, want het wordt veel meer."],"tip":"Uit het boekje: ‘Als echte Hagenees mot je deze in ieder geval kenne, of je ’t ook lekkah vind, ken me nie scheile.’"},
-{"c":"D13","cat":"d","sub":"Toetjes","t":"Death by chocolate","d":"Chocolademousse met espresso en koffielikeur","meta":"Vegetarisch · ± 20 personen · 45 min + 240 min koelen · steelpan + 3 kommen","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["600 g pure chocolade, in blokjes","2 kopjes espresso","1 klein kopje Kahlúa, Baileys of Tia Maria (± 50 ml)","1 liter slagroom","3 dl eiwit (± 9 eieren)","100–150 g poedersuiker","Frambozen of aardbeien, voor erbij"],"steps":["Smelt de chocolade au bain-marie, zonder te laten koken. Roer de espresso erdoor en dan voorzichtig de likeur. Laat afkoelen tot lauw.","Klop de slagroom lobbig, zo dik als yoghurt, en zet in de koelkast.","Klop het eiwit echt stijf in een schone, vetvrije kom.","Voeg de poedersuiker toe en roer voorzichtig tot het gebonden is.","Spatel de chocolade voorzichtig door het eiwit, en daarna de slagroom.","Zet minimaal 2–4 uur koud. Serveer met frambozen of aardbeien."],"pit":["Het geheim zit in de koffie, de likeur en goed geklopt eiwit.","Kom en gardes moeten brandschoon en vetvrij zijn. Ga nooit met je vinger in het eiwit om te proeven: dan zakt het in en komt het niet meer goed.","Chocolade te heet? Dan zakken het eiwit en de slagroom in.","Het ei blijft rauw: neem heel verse eieren, maak het op de dag zelf en bewaar het koud. Niet voor zwangeren of mensen met verminderde weerstand."],"tip":"Dit is megaveel, voor een feest of als je iets moet meenemen. Voor 10 personen: alles door 2 (300 g chocolade, 500 ml slagroom, 1½ dl eiwit). Voor 5: alles door 4. Er zitten koffie en alcohol in; maak voor de kinderen een deel zonder."},
-{"c":"D14","cat":"d","sub":"Toetjes","t":"Choco-strawberries","d":"Aardbeien met een jasje van pure chocolade","meta":"Vegetarisch · ± 25 stuks · 20 min + 120 min koelen · steelpan + kom","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["300 g pure chocolade","± 500 g aardbeien, met kroontje","Klein scheutje melk"],"steps":["Was de aardbeien en dep ze heel goed droog. Laat het kroontje eraan.","Smelt de chocolade met een klein beetje melk au bain-marie en roer glad.","Houd de aardbeien aan het kroontje vast en doop ze in de chocolade.","Leg ze op bakpapier of op een mooie schaal en zet een paar uur in de koelkast."],"pit":["Niet te veel melk, anders wordt de chocolade niet meer hard. Zonder melk kan ook, dan wordt het laagje knapperiger.","Wordt de chocolade korrelig en stug, dan is er een beetje water bij gekomen. Droge aardbeien en een droge kom voorkomen dat."]},
-{"c":"D11","cat":"d","sub":"Toetjes","t":"IJs met warme kersen, geflambeerd","d":"Vanille-ijs met vlammende likeur","meta":"Vegetarisch · 4 personen · 10 min · steelpan + soeplepel","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["± 8 bollen vanille-ijs","1 pot kersen","± 4 el likeur of sterke drank van ongeveer 40%, zoals Grand Marnier, cognac of rum"],"steps":["Verwarm de kersen in een steelpannetje.","Schep het ijs in hittebestendige schaaltjes en verdeel de kersen erover.","Zet de fles weg. Schenk een beetje likeur in een diepe metalen soeplepel en steek aan met een lange aansteker.","Giet de brandende likeur bij het serveren over de kersen en het ijs. Wacht tot de vlam helemaal uit is voordat je gaat eten."],"pit":["Pas op met vuur: afzuigkap uit, niets brandbaars in de buurt, haren en mouwen weg, een deksel klaar om te doven en kinderen op afstand.","Schenk nooit rechtstreeks uit de fles bij een vlam.","De vlam is bij fel licht slecht te zien. Likeur met weinig alcohol vat geen vlam."],"tip":"Voor de kinderen: alleen ijs met warme kersen. De alcohol brandt niet helemaal weg."},
-{c:"D6",cat:"d",sub:"Cake en taart",t:"Het beste bananenbrood",src:[M,"https://miljuschka.nl/het-beste-bananenbrood-recept-ooit/"]},
-{"c":"TA7","cat":"d","sub":"Cake en taart","t":"Citroencake","d":"Met siroop van citroen en sinaasappel","meta":"Vegetarisch · ± 10 personen · 20 min + 60 min oven · springvorm van 22 cm","status":"Uit het oude receptenboekje","ing":["## Cake","200 g roomboter, op kamertemperatuur","150 g kristalsuiker","250 g zelfrijzend bakmeel of cakemeel","3 eieren","Snufje zout","## Siroop","1 citroen","1 sinaasappel","200 g poedersuiker"],"steps":["Oven op 160 °C (het boekje zegt 150–170 °C). Vet een springvorm of ovenschaal van ± 22 cm in.","Mix boter, suiker, bakmeel, eieren en zout goed tot een gladde massa. Doe in de vorm.","Bak 45–60 min. De cake is gaar als een satéprikker er droog uitkomt.","Siroop: boen de citroen en sinaasappel schoon, rasp de schil en pers ze uit. Verwarm sap en rasp en los de poedersuiker erin op tot het glazig is. Laat afkoelen.","Prik gaatjes in de gare cake en sprenkel de siroop erover. Laat intrekken."]},
-{"c":"TA8","cat":"d","sub":"Cake en taart","t":"Kersentaart of MonChoutaart","d":"Zonder oven, met kersen of bosvruchten","meta":"± 12 personen · 30 min + 240 min koelen · springvorm, geen oven","status":"Nog niet getest · uit het oude receptenboekje","ing":["1 rol tarwekoekjes","150 g boter","1½ pakje MonChou","80 g suiker","250 ml slagroom","1 blik vlaaivulling, kersen of bosvruchten"],"steps":["Verkruimel de koekjes. Smelt de boter en meng met de kruimels.","Doe in een ingevette springvorm van gemiddelde maat (± 24 cm) en druk goed aan. Zet in de koelkast tot de bodem koud en stevig is.","Meng de MonChou met de suiker. Klop de slagroom stijf en spatel er voorzichtig door.","Strijk over de bodem en laat in de koelkast opstijven, ± 4 uur of een nacht.","Verdeel tot slot de vlaaivulling erover."],"tip":"Handig voor een feest: de dag ervoor maken en de vlaaivulling er op de dag zelf op."},
-{"c":"KO1","cat":"d","sub":"Koekjes","t":"Koggetjes","d":"Knapperige karamelkoekjes","meta":"Vegetarisch · ± 25 stuks · 40 min + 14 min oven · steelpan + bakplaat","status":"Nog niet getest · uit het oude receptenboekje","ing":["## Karamel","75 g kristalsuiker","## Deeg","100 g roomboter","125 g basterdsuiker","150 g bloem","1 tl bakpoeder","Mespunt zout","25 ml water (¼ dl)"],"steps":["Karamel: laat de suiker in een pan op laag vuur lichtbruin smelten. Giet uit op bakpapier en laat hard worden.","Breek de karamel in stukken en maal tot gruis in de keukenmachine.","Oven op 160 °C. Laat de boter zacht worden en roer met de basterdsuiker en het zout tot room.","Zeef de bloem en het bakpoeder erboven en roer door. Voeg het water toe en als laatste de karamelkruimels.","Maak kleine balletjes en leg ze met 5 cm tussenruimte op een bakplaat met bakpapier. Bak 14 min."],"pit":["Gesmolten suiker is gloeiend heet: niet aanraken of proeven, en kinderen op afstand.","De koekjes zijn nog zacht als ze uit de oven komen. Laat ze op de plaat afkoelen, dan worden ze knapperig."]},
+{"c":"A1","cat":"h","sub":"Aardappel, vlees en groente","t":"Kippendijen met honing (en mosterd), zoete aardappel en appelmoes","meta":"Vlees · 4 personen · 45 min · bakplaat + ovenschaal + 1 pan","ing":["600 g kippendijfilet","2 el honing","1 el grove mosterd (alleen voor de helft)","3 el olijfolie","Paar takjes tijm (of 1 tl gedroogd)","2 zoete aardappels, in blokjes","1 rode ui, in parten","400 g broccoli of sperziebonen","1 pot appelmoes (of zelf: 4 appels, geschild en in blokjes, 10 min zacht koken met een scheutje water, grof prakken)"],"steps":["Oven op 200 °C. Zoete aardappel en ui met 2 el olie, tijm, peper en zout op de bakplaat, 35 min roosteren (halverwege omscheppen).","Verdeel de kip over twee kommen. Kom 1: 1 el honing + ½ el olie. Kom 2: 1 el honing + 1 el mosterd + ½ el olie. Beide met peper en zout.","Leg de kip in de ovenschaal, mosterdkip aan één kant. Na 10 min bij de aardappels in de oven, 25 min tot gaar en goudbruin.","Kook of stoom de broccoli of sperziebonen 4–5 min.","Serveer alles apart op tafel: kip met en zonder mosterd, zoete aardappel, groente en appelmoes. Iedereen kiest zelf."]},
+{"c":"A3","cat":"h","sub":"Aardappel, vlees en groente","t":"Echte oma-gehaktballen","d":"Met witbrood, kruiden en worcestersaus","meta":"Vlees · 4 personen · 40 min · 1 braadpan","ing":["500 g half-om-halfgehakt","2 (oude) witte boterhammen, het kruim","1 ei","Scheutje worcestersaus","Groene kruiden: rozemarijn, tijm, oregano of gehaktkruiden","Optioneel: 1 ui, fijngesneden","± ½ tl zout, peper","± 40 g boter, om in te bakken"],"steps":["Kruimel het brood boven een kom. Meng met het gehakt, ei, worcestersaus, kruiden, zout, peper en eventueel de ui en kneed kort door elkaar.","Draai er met natte handen 4 grote of 8 kleine ballen van.","Bak ze in ± 8 min rondom bruin in hete boter.","Draai het vuur laag, doe een scheutje water in de pan en laat met het deksel schuin erop gaar worden: ± 20 min voor grote en 10–12 min voor kleine ballen. Van binnen mogen ze niet meer roze zijn."],"pit":["Kneed niet te lang, dan worden de ballen stevig in plaats van mals."]},
+{"c":"W1","cat":"h","sub":"Wraps, burgers & broodjes","t":"Sticky kip-wraps met geroosterde biet en courgette","meta":"Vlees · 4–5 personen · 40 min · bakplaat + koekenpan","ing":["500–600 g kippendijfilet","3–4 gekookte bietjes","2 courgettes","1 rode ui","4–5 grote wraps","1 el honing, 2 el sojasaus","1 tl komijn, 1 tl paprikapoeder","Olijfolie, peper en zout","250 g Griekse yoghurt, 1 citroen, 1 teen knoflook","Flinke hand verse munt","Handje rode besjes (of granaatappelpitjes)","Optioneel: feta"],"steps":["Oven op 220 °C. Biet, courgette en ui in grove stukken met olie, komijn, ½ tl paprikapoeder, peper en zout, 25 min roosteren.","Meng de kip met honing, sojasaus, ½ tl paprikapoeder en een scheut olie. Rondom bruin bakken, dan op middelhoog vuur gaar en sticky laten worden.","Yoghurtsaus: yoghurt met rasp en sap van ½ citroen, geraspte knoflook, zout en veel fijngesneden munt.","Wraps kort opwarmen in de droge pan.","Alles apart op tafel met rode besjes en eventueel feta. Iedereen vult zelf; voor de kinderen wat kip en courgette apart zonder saus."],"tip":"Variatie volwassenen: chilivlokken of harissa door de kip."},
+{"c":"P4","cat":"h","sub":"Pasta & Italiaans","t":"Penne met spekjes, ei en tomaatjes","d":"Met ei, kookroom en basilicum","meta":"Vlees · 4 personen · 25 min · koekenpan + pastapan","ing":["± 400 g penne","± 200 g spekjes (of varkens-chipolataworstjes)","± 250 g cherrytomaatjes","2 eieren","± 100 ml kookroom (flinke scheut, Blue Band met de paarse dop)","1 teen knoflook","Handje basilicumblaadjes","Peper en zout"],"steps":["Kook de penne volgens het pak.","Bak ondertussen de spekjes uit, of bak de worstjes gaar en snijd ze in stukjes. Halveer de tomaatjes.","Klop de eieren los met de kookroom, de geperste knoflook, peper en zout.","Giet de pasta af en doe hem terug in de pan. Mix, spekjes of worst en tomaatjes erbij.","Verwarm nog maximaal 5 min op laag vuur en blijf roeren, tot er kleine roerei-achtige stukjes aan de pasta zitten.","Basilicum erop en meteen eten."],"pit":["Niet langer dan 5 min verwarmen, anders wordt het smotsig."]},
+{"c":"T3","cat":"h","sub":"Uit de oven","t":"Kabeljauw uit de oven met mozzarella en tomaatjes","d":"Alles in één ovenschaal","meta":"Vis · 4 personen · 10 min + 20 min oven · 1 ovenschaal","ing":["± 600 g kabeljauwfilet","± 2 bollen mozzarella, in plakken","± 300 g cherrytomaatjes","Handje basilicumblaadjes","Olijfolie, peper en zout"],"steps":["Oven op 220 °C. Dep de vis droog en laat de mozzarella goed uitlekken.","Leg de kabeljauw in een ovenschaal met olijfolie, peper en zout. Verdeel de tomaatjes en de mozzarella erover.","Zet in de oven en kijk na 15 min. De vis is klaar als hij in het dikste deel makkelijk uit elkaar valt.","Leg de basilicum erop en serveer."],"pit":["In het oorspronkelijke recept staat 30–35 min op 220 °C. Dat is lang voor losse filets, die worden dan droog. Alleen bij een groot, dik stuk of een volle, diepe schaal heb je die tijd nodig."],"tip":"Lekker met broccoli en aardappeltjes."},
+{"c":"T4","cat":"h","sub":"Uit de oven","t":"Kip cranberry met rozemarijn","d":"Kun je hoge ogen mee gooien","meta":"Vlees · 4 personen · 10 min + 30 min oven · 1 ovenschaal","ing":["± 600 g kipfilet, gehalveerd","1 pot cranberrycompote","± 125 ml kookroom (half flesje, Blue Band met de paarse dop)","Paar takjes rozemarijn","Peper en zout"],"steps":["Oven op 220 °C. Meng de cranberrycompote en de kookroom in een ovenschaal tot een gladde saus.","Leg de halve kipfilets erin en bestrooi met peper en zout. Prik in elk stuk een takje rozemarijn.","Bak ± 30 min, tot de kip gaar is: 75 °C in het midden, of geen roze meer als je hem doorsnijdt. Kijk bij dunne stukken na 20 min."],"tip":"Lekker met aardappeltjes of pasta en broccoli of spruitjes.","photos":[{"src":"img/t4-kip-cranberry.jpg","cap":"Met cranberry's, sinaasappel en rozemarijn"}]},
+{"c":"B6","cat":"h","sub":"Bijgerechten","t":"Aardappelgratin met tijm en knoflook","meta":"Vegetarisch · 8 personen · 15 min + 60 min oven · steelpan + ovenschaal","ing":["1,5 kg vastkokende aardappels, in dunne plakjes","400 ml room, of half room en half melk","2 tenen knoflook, paar takjes tijm","Nootmuskaat, peper en zout, klontje boter"],"steps":["Oven op 180 °C. Breng room, knoflook en tijm net aan de kook.","Leg de plakjes dakpansgewijs in een ingevette ovenschaal, met peper, zout en nootmuskaat. Giet de room erover.","Bak 60 min tot goudbruin en een mes er zacht in gaat."],"tip":"Vooruit: kan eerder de oven in. Afdekken met folie en vlak voor het eten 15 min terug in de oven om op te warmen."},
+{"c":"B7","cat":"h","sub":"Bijgerechten","t":"Gekleurde worteltjes uit de oven","meta":"Vegetarisch · 8 personen · 5 min + 25–30 min oven · bakplaat","ing":["± 750 g gekleurde worteltjes","2 el olijfolie, 1 el honing, paar takjes tijm, zout","Optioneel: rasp van een (bloed)sinaasappel"],"steps":["Halveer de worteltjes in de lengte en meng met olie, honing, tijm en zout.","25–30 min op 200 °C, bijvoorbeeld mee met het vlees.","Eventueel sinaasappelrasp erover."]},
+{"c":"B8","cat":"h","sub":"Bijgerechten","t":"Haricots verts met boter en amandel","meta":"Vegetarisch · 8 personen · 10 min · 1 pan","ing":["500 g haricots verts","Klontje boter, rasp van ½ citroen","30 g amandelschaafsel of pistache, geroosterd"],"steps":["Kook de boontjes 4 min.","Schep om met boter, citroenrasp en de noten."]},
+{"c":"F2","cat":"h","sub":"Feest- & kerstgerechten","t":"Beef Wellington","meta":"8 personen · ± 1 uur werk + 30 min oven · braadpan + steelpannetje + bakplaat","src":["Allerhande","https://www.ah.be/allerhande/recept/R-R1202014/beef-wellington-in-croissantdeeg-met-gouden-gluhweinjus"],"ing":["700 g ossenhaas, middenstuk (ruim genoeg voor 8)","500 g kastanjechampignons, 2 sjalotten, 2 tenen knoflook, paar takjes tijm","20 g gedroogde porcini + 150 ml rode wijn of port","40 g boter (voor het vlees en de champignons)","4 plakken parmaham","Rasp van 1 citroen","1–2 rollen vers roomboterbladerdeeg","1 eidooier (over van de pavlova)","## Saus","150 ml rode wijn of port","400 ml runderfond","1 sinaasappel, in plakken","Paar takjes tijm, 2–3 tl kaneel","Peper en zout","25 g koude boter"],"steps":["Dep het vlees droog, peper en zout. Bak het in de braadpan rondom 1–2 min bruin in hete, schuimende boter, niet gaar. Laten afkoelen, pan bewaren.","Breng de wijn of port aan de kook in een steelpannetje en laat de porcini er 10 min in weken. Knijp ze uit en hak ze fijn. Hak champignons, sjalot en knoflook fijn in de keukenmachine. Bak alles samen in de braadpan in de boter met tijm 10 min, tot al het vocht weg is. Laten afkoelen.","Smeer het afgekoelde vlees in met de citroenrasp. Leg de parmaham iets overlappend op vershoudfolie, smeer de champignons erover, leg het vlees erop en rol strak op. Minstens 20 min in de vriezer, of tot de volgende dag in de koelkast.","Saus: doe de port of rode wijn in de braadpan waarin het vlees en de champignons met sjalot zijn gebakken. Voeg de fond, de sinaasappelplakken, tijm en kaneel toe en breng op smaak met peper en zout. Laat inkoken tot ± 250 ml, zeef en zet apart.","Oven op 200 °C. Leg de rollen deeg iets overlappend tot ± 30 × 40 cm en druk de naad aan. Vlees zonder folie in het midden, deeg eromheen vouwen, naad onder. Bestrijk met eidooier en kerf licht in.","Bak ± 30 min tot goudbruin en de kern 50 °C is. Dek af met aluminiumfolie en laat ± 15 min rusten. Warm intussen de saus op en klop vlak voor het serveren de koude boter erdoor. Snijd in dikke plakken. Saus los op tafel."],"tip":"Vooruit werken: stap 1 t/m 4 kunnen de dag ervoor. Het vlees in bladerdeeg kan 's middags al klaar in de koelkast.","fb":["Kerntemperatuur: na 30 min op 200 °C was de kern 50 °C. Daarna afgedekt met aluminiumfolie: perfect."],"photos":[{"src":"img/f2-wellington.jpg","cap":"In bladerdeeg, met een rendier van deeg erop"}]},
+{"c":"F3","cat":"h","sub":"Feest- & kerstgerechten","t":"Kalkoen-Wellington met wortel, vijg en abrikoos","photos":[{"src":"img/f3-kalkoen.jpg","cap":"Versierd met sterren en rendieren van bladerdeeg, met puree, haricots verts en roodlofsalade"}],"meta":"Vlees · 10 personen · 45 min werk + koelen + 80 min oven · koekenpan + steelpan + bakplaat","ing":["## Vlees","800 g kalkoenfilet, in één stuk","Klontje boter, peper en zout","± 8 plakken parmaham","2 rollen vers roomboterbladerdeeg","1 eidooier","## Wortellaag","300 g wortel, fijn geraspt (fijne kant van de rasp)","1 sjalot, fijn gesnipperd","Klontje boter, paar takjes tijm","1–2 el balsamicoazijn (of een scheut rode wijn)","5 zachte gedroogde abrikozen, in kleine stukjes","2–3 el vijgenjam","## Abrikozensaus","10 el abrikozenjam, 200 ml kippenfond, 1 el citroensap","1 kaneelstokje","Optioneel voor de volwassenen: 150 ml rode wijn"],"steps":["Dep de kalkoen droog, peper en zout. Bak hem in de koekenpan in boter rondom bruin (± 5 min), niet gaar. Laten afkoelen.","Wortellaag: fruit de sjalot 3 min in boter en bak de fijn geraspte wortel met tijm 5 min mee. Blus af met balsamico (of rode wijn) en laat inkoken tot er geen vocht meer in de pan staat. Roer abrikoos en vijgenjam erdoor: plakkerig, niet nat. Peper en zout, helemaal laten afkoelen.","Leg de parmaham iets overlappend op vershoudfolie en smeer er een dun laagje wortel over. Kalkoen erop en strak oprollen in de folie. Minstens 20 min in de vriezer of tot 12 uur in de koelkast: dan blijft hij stevig en wordt het deeg niet zompig.","Abrikozensaus: verwarm de jam met fond, citroensap en het kaneelstokje en laat 5 min zacht trekken. Schep de helft eruit voor de kinderen. Giet de rode wijn bij de rest en laat 10 min inkoken tot een dunne stroop. Los op tafel, vlak voor het eten opwarmen.","Oven op 200 °C. Leg de rollen deeg iets overlappend en druk de naad aan. Haal de folie eraf, leg de rol in het midden en rol het geheel strak in het bladerdeeg, naad onder. Steek uit de deegresten vormpjes (sterren, blaadjes) en versier de Wellington ermee; een likje eidooier eronder houdt ze op hun plek. Bestrijk alles met eidooier en prik een klein gaatje voor de stoom.","Bak 20 min op 200 °C. Zet de oven dan op 170 °C en bak nog maximaal 1 uur, tot de kern in het dikste stuk 72 °C is (vleesthermometer).","Laat 10–15 min rusten onder losse aluminiumfolie; de kern loopt dan op tot ± 75 °C. Snijd met een scherp kartelmes in dikke plakken."],"pit":["Wortel fijn raspen en dun uitsmeren: met grof geraspte wortel en een dikke laag valt de Wellington uit elkaar.","Rol twee keer strak op: eerst in de folie, daarna in het bladerdeeg. Losjes gerold valt hij bij het snijden uit elkaar.","Wortellaag droog en helemaal koud, anders wordt het deeg slap.","Niet overslaan: de vriezer of 12 uur koelkast, anders wordt hij zompig.","Na 20 min op 200 °C is de kern nog lang niet gaar: reken op 20 min op 200 °C plus tot 1 uur op 170 °C.","Wijn kookt niet helemaal alcoholvrij in: de saus met wijn is voor de volwassenen."],"tip":"Lekker met aardappelpuree en haricots verts. Voor de jongsten: een plak met weinig wortel en het abrikozensausje zonder wijn."},
+{"c":"V11","cat":"v","sub":"Voorgerechten","t":"Broccolisoep van de tandarts","d":"Romig, met kruidenkaas en gerookte kip","meta":"Vlees · ± 3–4 personen · 35 min · 1 pan + staafmixer","ing":["1 broccoli","1 pakje wittewijnsaus (of een klein scheutje witte wijn)","½ pakje MonChou of blanco roomkaas (of culinaire room)","½ pakje kruidenkaas, Paturain of Boursin","± 200 g gerookte of gebraden kipfilet, in dikke plakken van de slager (of gerookte kip van AH)","Peper en zout"],"steps":["Snijd de broccoli in stukken, de steel mag mee, en kook in 15–20 min zacht.","Giet af en vang het kookvocht op. Pureer de broccoli met de staafmixer of in de blender.","Maak de wittewijnsaus aan met kookvocht of water: neem 2 keer zoveel vocht als op het pakje staat. Roer door de broccolipuree. Zonder pakje: een klein scheutje witte wijn en kookvocht tot de soep de dikte heeft die je wilt.","Roer de MonChou erdoor voor het romige en de kruidenkaas voor een pittig smaakje.","Snijd de kip in blokjes, doe alles bij elkaar en warm de soep zachtjes op. Proef pas dan op peper en zout: kaas en kip zijn al zout."],"pit":["Na de kaas niet meer hard laten koken, dan kan de soep schiften.","Eten er kinderen mee? Laat de witte wijn weg."],"tip":"Perfect als je brak of ziek bent, of als je net je verstandskiezen hebt laten trekken. Vegetarisch: laat de kip weg."},
+{"c":"V5","cat":"v","sub":"Salades","t":"Watermeloensalade met feta en munt","meta":"Vegetarisch · voorgerecht · 4 personen · 10 min · geen pan","ing":["1 part watermeloen","200 g feta","3 takjes munt","3 el olijfolie extra vierge","Peper"],"steps":["Haal de pitten uit de meloen, snijd het vruchtvlees van de schil en dan in stukjes. Snijd de feta in blokjes.","Leg de meloen op een schaal met de feta erover.","Snijd de muntblaadjes in dunne reepjes en strooi ze erover. Maak af met peper en de olijfolie."],"tip":"Munt over? Lekker bij aardbeien, of voor verse muntthee.","photos":[{"src":"img/v5-watermeloen-feta.jpg","pos":"50% 62%","cap":"Met feta, munt en geroosterde pitjes"}]},
+{"c":"V7","cat":"h","sub":"Bijgerechten","t":"Roodlofsalade met sinaasappel en pistache","meta":"Vegetarisch · 8 personen · 10 min · geen pan","ing":["2–3 struikjes roodlof, blaadjes los","2 sinaasappels, in partjes","Handje pistache","Dressing: 3 el olijfolie, sap van ½ citroen, 1 tl honing, zout"],"steps":["Roodlof en sinaasappel op een schaal, pistache erover.","Dressing apart in een potje en pas vlak voor het eten erover. Honing en sinaasappel halen het bittere eraf."]},
+{"c":"D7","cat":"d","sub":"Toetjes","t":"Kaneelpavlova met pralineroom en verse vijgen","meta":"Ottolenghi & Helen Goh (Sweet) · 10–12 personen · herfst, vijgenseizoen","src":["Ottolenghi","https://ottolenghi.co.uk/pages/recipes/cinnamon-pavlova-praline-cream-fresh-figs"],"ing":["## Meringue","5 eiwitten","100 g witte basterdsuiker","100 g bruine basterdsuiker","1½ tl kaneel","1 tl witte-wijnazijn (of citroensap)","Snufje zout","## Pralineroom (iets minder dan origineel)","50 g amandelschaafsel","80 g fijne kristalsuiker","2 el water","150 ml slagroom","300 g mascarpone","## Afwerking","50 g pure chocolade (70%), fijngehakt","600 g verse vijgen in plakken van 1 cm","3 el honing","20 g amandelschaafsel of gehakte pistache","Kerstversie: frambozen en muntblaadjes met eetbare goudspray"],"photos":[{"src":"img/d7-moody.jpg","cap":"Met chocoladestrepen, amandelschaafsel en eetbare bloemen"},{"src":"img/d7-kerstdiner.jpg","cap":"Met frambozen en munt met goudspray"}],"steps":["Rooster alle 70 g amandelen 7–8 min op 170 °C; verdeel in 20 g en 50 g.","Oven naar 120 °C. Teken een cirkel van 23 cm op bakpapier en draai het om.","Verwarm eiwit, suikers en azijn 4 min au bain-marie (klein laagje water, kom raakt het water niet) en roer met de garde tot de suiker is opgelost. Vervang het warme water door koud water, zet de kom erin en klop 5–7 min met de handmixer op hoog tot koud, stijf en glanzend. Kaneel en zout erdoor. Tip: met 3 eiwitten en 225 g suiker bleef hij te slap.","Strijk uit als nest met hogere randen. Bak 3 uur, laat ±2 uur afkoelen in de uitgezette oven.","Smelt de chocolade en bestrijk voorzichtig alleen de binnenkant van het nest. ±2 uur laten opstijven.","Kook suiker en water tot donkergouden karamel. Niet roeren, anders kristalliseert het: alleen de pan zwenken. Giet over de 50 g amandelen, laat hard worden en maal fijn.","Klop room en mascarpone ±1 min stijf (niet langer, anders schift het). Schep de praline er pas op het allerlaatste moment door, vlak voor het vullen: dan blijft hij knapperig.","Vlak voor serveren: room in het nest, vijgen erop, honing verwarmen met de 20 g noten en erover sprenkelen."],"fb":["Praline pas op het laatste moment door de room scheppen, voor een knapperig effect","Volgende keer: de room luchtiger maken. Idee: klop de slagroom eerst apart lobbig en spatel de mascarpone er daarna voorzichtig door, of neem meer slagroom en minder mascarpone (bijvoorbeeld 250 ml slagroom en 200 g mascarpone)"],"pit":["Basterdsuiker maakt het schuim slapper, want die suiker houdt meer vocht vast. In een test bleef de meringue met 4 eiwitten vla-achtig, met een 5e eiwit lukte het. Met basterdsuiker dus 5 eiwitten. Met fijne kristalsuiker en gewone bruine suiker zijn 4 genoeg.","Te veel suiker per eiwit: met 3 eiwitten en 225 g suiker bleef hij te slap.","Lang genoeg kloppen: zet de kom in koud water en klop op hoog tot de kom helemaal koud is, soms 10 minuten of langer.","Azijn of citroensap aan het begin, bij het eiwit en de suikers. Zout pas aan het eind, met de kaneel.","Schone, vetvrije kom, zonder een spoortje eigeel.","Eiwit niet te heet laten worden: maximaal 4 minuten au bain-marie, de kom mag het water niet raken.","Redden als het vla-achtig blijft: klop 1 extra eiwit apart tot zachte pieken en klop het er lepel voor lepel door.","Karamel voor de praline: niet roeren, alleen de pan zwenken.","Pralineroom: niet langer dan ongeveer 1 minuut kloppen, anders schift hij."],"tip":"Planning: meringue tot 3 dagen vooraf (losjes in folie), gemalen praline tot een week in een afgesloten pot (niet in de koelkast). Chocolade op de ochtend zelf. Room (nog zonder praline) op de dag zelf kloppen, tot een paar uur vooraf in de koelkast. Pas vlak voor serveren vullen."},
+{"c":"D8","cat":"d","sub":"Toetjes","t":"Pavlova met stoofpeertjes, bloedsinaasappel en granaatappel","meta":"Naar Pien Wekking · 8–10 personen · meringue daags ervoor, 10 min afmaken · bakplaat","src":["Pien Wekking (LINDA.)","https://www.linda.nl/meiden/recept-pien-wekking-linda-meiden-kerst/"],"ing":["## Meringue","5 eiwitten","1 potje stoofpeersuiker (200 g, bijvoorbeeld van AH)","1 tl witte-wijnazijn, 1 tl maïzena","## Room","250 ml slagroom","1 el suiker, ½ tl vanille-extract (of het merg van ½ vanillestokje)","Rasp van ½ citroen","## Erop","3 stoofpeertjes, gestoofd (zelf gestoofd met rood sap, suiker, kaneel en sinaasappelschil)","2–3 bloedsinaasappels, in partjes","Pitjes van 1 granaatappel","## Praline en goud","50 g amandelschaafsel, 80 g fijne kristalsuiker, 2 el water","Eetbare goudspray"],"steps":["Daags ervoor: oven op 120 °C. Klop het eiwit met de azijn stijf in een schone, vetvrije kom. Voeg de stoofpeersuiker lepel voor lepel toe en klop tot het schuim stijf en glanzend is. Spatel de maïzena erdoor.","Daags ervoor: strijk uit tot een nest van ± 26 cm op bakpapier. Bak 1¾ uur en laat afkoelen in de uitgezette oven. Luchtdicht bewaren, niet in de koelkast.","Praline (kan daags ervoor): rooster het amandelschaafsel in een droge pan. Verwarm suiker en water tot goudbruine karamel; niet roeren, alleen de pan zwenken. Amandelen erdoor, uitspreiden op bakpapier en hard laten worden. Grof hakken en luchtdicht bewaren.","Snijd de stoofpeertjes in plakjes of partjes en laat ze uitlekken. Snijd de bloedsinaasappels in partjes.","Vlak voor het toetje: klop de slagroom met suiker, vanille en citroenrasp lobbig. In het nest, dan peer, bloedsinaasappel en granaatappel erop. Strooi de praline erover en geef er een wolkje goudspray over. Meteen serveren."],"pit":["Azijn meteen bij het begin, in een schone, vetvrije kom.","5 eiwitten op een potje stoofpeersuiker (200 g) geeft een stevig schuim; met minder eiwit bleef het vla-achtig.","Pas vlak voor het serveren vullen, anders wordt de meringue zacht.","Praline pas op het laatst erover, dan blijft hij knapperig."],"fb":["Suiker, vanille en citroen in de room gingen op gevoel; hier staan de gebruikelijke verhoudingen"],"tip":"Stoof de peertjes mee met een grotere portie: 3 peertjes zijn genoeg voor deze pavlova.","photos":[{"src":"img/d8-pavlova.jpg","cap":"Met stoofpeertjes, bloedsinaasappel, granaatappel en goudspray"}]},
+{"c":"D12","cat":"d","sub":"Toetjes","t":"Haagse bluf","d":"Het roze schuimtoetje waar Haagse Bluf naar heet","meta":"Vegetarisch · 4 personen · 10 min · mixer","ing":["2 heel verse eiwitten","2 dl bessensap of aanmaaklimonade (roze!)","70 g suiker","Biscuitjes, voor erbij"],"steps":["Doe het eiwit, het sap en de suiker in één grote, schone en vetvrije kom.","Klop vlak voor het eten met de mixer stijf, tot een luchtig roze schuim. Neem de tijd, het duurt een paar minuten.","Schep in glazen en eet meteen op, met biscuitjes."],"pit":["Pas op het laatste moment kloppen: het schuim zakt snel in.","Het ei blijft rauw: neem heel verse eieren, maak het op de dag zelf en bewaar het koud. Niet voor zwangeren of mensen met verminderde weerstand.","Neem een ruime kom, want het wordt veel meer."],"tip":"‘Als echte Hagenees mot je deze in ieder geval kenne, of je ’t ook lekkah vind, ken me nie scheile.’"},
+{"c":"D13","cat":"d","sub":"Toetjes","t":"Death by chocolate","d":"Chocolademousse met espresso en koffielikeur","meta":"Vegetarisch · ± 20 personen · 45 min + 240 min koelen · steelpan + 3 kommen","ing":["600 g pure chocolade, in blokjes","2 kopjes espresso","1 klein kopje Kahlúa, Baileys of Tia Maria (± 50 ml)","1 liter slagroom","3 dl eiwit (± 9 eieren)","100–150 g poedersuiker","Frambozen of aardbeien, voor erbij"],"steps":["Smelt de chocolade au bain-marie, zonder te laten koken. Roer de espresso erdoor en dan voorzichtig de likeur. Laat afkoelen tot lauw.","Klop de slagroom lobbig, zo dik als yoghurt, en zet in de koelkast.","Klop het eiwit echt stijf in een schone, vetvrije kom.","Voeg de poedersuiker toe en roer voorzichtig tot het gebonden is.","Spatel de chocolade voorzichtig door het eiwit, en daarna de slagroom.","Zet minimaal 2–4 uur koud. Serveer met frambozen of aardbeien."],"pit":["Het geheim zit in de koffie, de likeur en goed geklopt eiwit.","Kom en gardes moeten brandschoon en vetvrij zijn. Ga nooit met je vinger in het eiwit om te proeven: dan zakt het in en komt het niet meer goed.","Chocolade te heet? Dan zakken het eiwit en de slagroom in.","Het ei blijft rauw: neem heel verse eieren, maak het op de dag zelf en bewaar het koud. Niet voor zwangeren of mensen met verminderde weerstand."],"tip":"Dit is megaveel, voor een feest of als je iets moet meenemen. Voor 10 personen: alles door 2 (300 g chocolade, 500 ml slagroom, 1½ dl eiwit). Voor 5: alles door 4. Er zitten koffie en alcohol in; maak voor de kinderen een deel zonder.","photos":[{"src":"img/d13-chocolademousse.jpg","cap":"In een glas, met donkere kersen"}]},
+{"c":"D14","cat":"d","sub":"Toetjes","t":"Choco-strawberries","d":"Aardbeien met een jasje van pure chocolade","meta":"Vegetarisch · ± 25 stuks · 20 min + 120 min koelen · steelpan + kom","ing":["300 g pure chocolade","± 500 g aardbeien, met kroontje","Klein scheutje melk"],"steps":["Was de aardbeien en dep ze heel goed droog. Laat het kroontje eraan.","Smelt de chocolade met een klein beetje melk au bain-marie en roer glad.","Houd de aardbeien aan het kroontje vast en doop ze in de chocolade.","Leg ze op bakpapier of op een mooie schaal en zet een paar uur in de koelkast."],"pit":["Niet te veel melk, anders wordt de chocolade niet meer hard. Zonder melk kan ook, dan wordt het laagje knapperiger.","Wordt de chocolade korrelig en stug, dan is er een beetje water bij gekomen. Droge aardbeien en een droge kom voorkomen dat."],"photos":[{"src":"img/d14-choco-strawberries.jpg","cap":"Gedoopt in pure chocolade"}]},
+{"c":"D11","cat":"d","sub":"Toetjes","t":"IJs met warme kersen, geflambeerd","d":"Vanille-ijs met vlammende likeur","meta":"Vegetarisch · 4 personen · 10 min · steelpan + soeplepel","ing":["± 8 bollen vanille-ijs","1 pot kersen","± 4 el likeur of sterke drank van ongeveer 40%, zoals Grand Marnier, cognac of rum"],"steps":["Verwarm de kersen in een steelpannetje.","Schep het ijs in hittebestendige schaaltjes en verdeel de kersen erover.","Zet de fles weg. Schenk een beetje likeur in een diepe metalen soeplepel en steek aan met een lange aansteker.","Giet de brandende likeur bij het serveren over de kersen en het ijs. Wacht tot de vlam helemaal uit is voordat je gaat eten."],"pit":["Pas op met vuur: afzuigkap uit, niets brandbaars in de buurt, haren en mouwen weg, een deksel klaar om te doven en kinderen op afstand.","Schenk nooit rechtstreeks uit de fles bij een vlam.","De vlam is bij fel licht slecht te zien. Likeur met weinig alcohol vat geen vlam."],"tip":"Voor de kinderen: alleen ijs met warme kersen. De alcohol brandt niet helemaal weg."},
+{"c":"TA7","cat":"d","sub":"Cake en taart","t":"Citroencake","d":"Met siroop van citroen en sinaasappel","meta":"Vegetarisch · ± 10 personen · 20 min + 60 min oven · springvorm van 22 cm","ing":["## Cake","200 g roomboter, op kamertemperatuur","150 g kristalsuiker","250 g zelfrijzend bakmeel of cakemeel","3 eieren","Snufje zout","## Siroop","1 citroen","1 sinaasappel","200 g poedersuiker"],"steps":["Oven op 160 °C (oorspronkelijk 150–170 °C). Vet een springvorm of ovenschaal van ± 22 cm in.","Mix boter, suiker, bakmeel, eieren en zout goed tot een gladde massa. Doe in de vorm.","Bak 45–60 min. De cake is gaar als een satéprikker er droog uitkomt.","Siroop: boen de citroen en sinaasappel schoon, rasp de schil en pers ze uit. Verwarm sap en rasp en los de poedersuiker erin op tot het glazig is. Laat afkoelen.","Prik gaatjes in de gare cake en sprenkel de siroop erover. Laat intrekken."]},
 {"c":"TR9","cat":"d","sub":"Traktaties","t":"Aapje met banaan","d":"Papieren aapje met een banaan en bananenschuimpjes","meta":"Traktatie · 12 stuks · 60 min · geen pan","photos":[{"src":"img/aapje-met-banaan.jpg","cap":"Met een zakje bananenschuimpjes"}],"ing":["12 bananen","± 300 g bananenschuimpjes","12 doorzichtige uitdeelzakjes","## Knutselspullen","12 vellen stevig wit papier, met een aapje erop getekend of geprint","Bruin kleurpotlood of wasco en bruin papier voor de gezichtjes","Schaar, lijm en plakband","Watervaste stift"],"steps":["Teken of print de aapjes, met een lang lijf en een krulstaart. Kleur ze in, plak er een gezichtje van bruin papier op en knip ze uit.","Knip in het lijf twee gleuven of plak er een strook papier overheen als bandje. Daar schuif je straks de banaan achter.","Vul elk zakje met een paar bananenschuimpjes en sluit het met plakband.","Schrijf met de stift een groet en de naam van de jarige op de bananenschil.","Schuif de banaan achter het bandje, plak het zakje ernaast vast en vouw de krulstaart om de onderkant."],"pit":["Kies stevige, net gele bananen: rijpe krijgen snel vlekken en dan zie je de tekst niet meer.","Voor kinderen tot ongeveer 5 jaar: snijd de schuimpjes klein, vanwege verslikken."],"tip":"Vooruit: knutsel de aapjes en vul de zakjes een paar dagen eerder. Schrijf op de bananen en zet alles in elkaar op de ochtend zelf. Leuk om de kinderen te laten inkleuren.","pos":"50% 4%"},
-{c:"O1",cat:"o",t:"Verse jus d'orange met passievruchtpitjes erin"},
-{c:"O2",cat:"o",t:"Croissantjes",d:"Met abrikozenjam, of chocoladecroissantjes"},
-{c:"O3",cat:"o",t:"Volle roeryoghurt met granola",d:"Met cacaonibs, honing en fruit"},
-{c:"O4",cat:"o",t:"Smoothie of smoothiebowl",d:"Met overnight oats of chiazaad",src:["Leuke recepten","https://www.leukerecepten.nl/recepten/smoothie-bowl-met-banaan-en-aardbei/"]},
-{c:"O5",cat:"o",t:"Wortel-variant",d:"Wortel, koekkruiden, kaneel en rozijnen, met honing, Griekse yoghurt en fruit erop"},
-{c:"O6",cat:"o",t:"Sticky mango",d:"Kokosmelk met suiker verwarmd, met banaan en mango"},
-{c:"O7",cat:"o",t:"Gekookt of gepocheerd eitje met avocado"},
-{c:"O8",cat:"o",t:"Wentelteefjes van suikerbrood"},
-{"c":"O9","cat":"o","t":"Smoothies: vijf combinaties","d":"Van sinaasappel met blauwe bes tot aardbei met balsamico","meta":"Vegetarisch · per combinatie 1–2 glazen · 5 min · blender","status":"Uit het oude receptenboekje","ing":["## 1. Sinaasappel en blauwe bes","1 sinaasappel, geschild","1 handje blauwe bessen","Yoghurt","Beetje honing, beetje olijfolie en sesamzaadjes","## 2. Aardbei en muesli","Aardbeien","Yoghurt","Muesli of cruesli","Eventueel een beetje honing","## 3. Sinaasappel, appel en wortel","1 sinaasappel","1 appel","Paar worteltjes","## 4. Perzik of mango met munt","1 perzik of mango","Blaadjes munt","Passievrucht","## 5. Aardbei en balsamico","2 handen aardbeien","2 tl balsamicoazijn","Scheutje slagroom, koffieroom of kookroom","Paar ijsklontjes"],"steps":["Kies een combinatie. Schil en ontpit het fruit en snijd harde soorten, zoals appel en wortel, klein.","Doe alles in de blender en mix glad. Te dik? Voeg een scheutje water, melk of sap toe.","Meteen opdrinken."],"tip":"Nummer 4 is ook lekker als cocktail, met een scheutje Bacardi voor de volwassenen. Nummer 5 is een waanzinnig welkomstdrankje voor borrels."},
-{"c":"L1","cat":"l","t":"Eitje-in-een-gat boterham","d":"Ook wel gebakken eitje plus, met gesmolten kaas","meta":"Vegetarisch · 1 persoon · 10 min · koekenpan","status":"Uit het oude receptenboekje","ing":["1 verse boterham","1 ei","Klontje boter","1 plak kaas","Eventueel een paar plakjes tomaat","Peper en zout"],"steps":["Druk met een glas een rondje uit de boterham.","Smelt de boter in de pan en leg de boterham erin.","Breek het ei en laat het in het gat glijden. Bak 2 min en draai om.","Leg de kaas en eventueel de tomaat erop en laat in 2–3 min smelten."],"tip":"Bak het uitgestoken rondje mee, lekker om in de dooier te dopen. Volgens het boekje ideaal als je brak bent."},
-{c:"L2",cat:"l",t:"Gepocheerd of gekookt ei met avocado"},
-{c:"L3",cat:"l",t:"Tonijnsalade"},
-{c:"L4",cat:"l",t:"Cantaloupe meloen met parmaham"},
-{"c":"L5","cat":"l","t":"Mozzarella-tomaatsalade met citroen","d":"De lekkerste Jamie Oliver-salade, met crème fraîche","meta":"Vegetarisch · 2 personen · 10 min · geen pan","status":"Uit het oude receptenboekje, hoeveelheden met ± zijn aangevuld","ing":["± 3 tomaten, in plakjes","± 1 bol mozzarella, in plakjes","± 2 el crème fraîche","1 citroen, alleen de geraspte schil","Beetje olijfolie, peper en zout"],"steps":["Leg de plakjes tomaat en mozzarella op een schaal.","Besmeer met crème fraîche en strooi er peper en zout over.","Rasp de citroenschil erover en maak af met een klein beetje olijfolie."]},
+{"c":"O9","cat":"o","t":"Smoothies: vijf combinaties","d":"Van sinaasappel met blauwe bes tot aardbei met balsamico","meta":"Vegetarisch · per combinatie 1–2 glazen · 5 min · blender","ing":["## 1. Sinaasappel en blauwe bes","1 sinaasappel, geschild","1 handje blauwe bessen","Yoghurt","Beetje honing, beetje olijfolie en sesamzaadjes","## 2. Aardbei en muesli","Aardbeien","Yoghurt","Muesli of cruesli","Eventueel een beetje honing","## 3. Sinaasappel, appel en wortel","1 sinaasappel","1 appel","Paar worteltjes","## 4. Perzik of mango met munt","1 perzik of mango","Blaadjes munt","Passievrucht","## 5. Aardbei en balsamico","2 handen aardbeien","2 tl balsamicoazijn","Scheutje slagroom, koffieroom of kookroom","Paar ijsklontjes"],"steps":["Kies een combinatie. Schil en ontpit het fruit en snijd harde soorten, zoals appel en wortel, klein.","Doe alles in de blender en mix glad. Te dik? Voeg een scheutje water, melk of sap toe.","Meteen opdrinken."],"tip":"Nummer 4 is ook lekker als cocktail, met een scheutje Bacardi voor de volwassenen. Nummer 5 is een waanzinnig welkomstdrankje voor borrels."},
+{"c":"L1","cat":"l","t":"Eitje-in-een-gat boterham","d":"Ook wel gebakken eitje plus, met gesmolten kaas","meta":"Vegetarisch · 1 persoon · 10 min · koekenpan","ing":["1 verse boterham","1 ei","Klontje boter","1 plak kaas","Eventueel een paar plakjes tomaat","Peper en zout"],"steps":["Druk met een glas een rondje uit de boterham.","Smelt de boter in de pan en leg de boterham erin.","Breek het ei en laat het in het gat glijden. Bak 2 min en draai om.","Leg de kaas en eventueel de tomaat erop en laat in 2–3 min smelten."],"tip":"Bak het uitgestoken rondje mee, lekker om in de dooier te dopen. Ideaal als je brak bent."},
+{"c":"L5","cat":"l","t":"Mozzarella-tomaatsalade met citroen","d":"De lekkerste Jamie Oliver-salade, met crème fraîche","meta":"Vegetarisch · 2 personen · 10 min · geen pan","ing":["± 3 tomaten, in plakjes","± 1 bol mozzarella, in plakjes","± 2 el crème fraîche","1 citroen, alleen de geraspte schil","Beetje olijfolie, peper en zout"],"steps":["Leg de plakjes tomaat en mozzarella op een schaal.","Besmeer met crème fraîche en strooi er peper en zout over.","Rasp de citroenschil erover en maak af met een klein beetje olijfolie."]}
 ];
-const STD={};
-const WEEK={id:"pub",t:"",d:"",g:[]};
-const WKI=[];
-const wk=(gi,i)=>WEEK.id+"-"+gi+"-"+(WKI[gi]?.[i]??i);
-const KR=[
-{c:"KERST-VOOR",cat:"v",sub:"Uit te proberen",t:"Bietjes met burrata en pistache",meta:"Borrel of voorgerecht · 8 personen · 10 min · geen pan",status:"Nog niet getest",src:["Allerhande","https://ah.nl/allerhande/recept/R-R1187869/babybietjes-met-burrata-en-pistachenoten"],
- ing:["400 g gekookte (baby)bietjes","1 grote of 2 kleine burrata's","40 g pistachenoten, grof gehakt","3 el olijfolie, ½ tl gemalen komijn","Handje basilicum, peper en zout"],
- steps:["Meng olie met komijn, peper en zout. Halveer de bietjes en schep ze erdoor.","Leg de bietjes op een platte schaal en scheur de burrata erover.","Strooi de pistache en basilicum erover. Als borrelhapje met crackers of geroosterd brood om mee te scheppen."]}
-];
-R.push(...KR);
-const MENU=[["KERST-VOOR","Borrel","Bietjes met burrata, om te scheppen"],["F2","Hoofdgerecht","Met gratin, worteltjes, haricots verts en roodlofsalade"],["D7","Dessert","Praline pas op het laatst door de room","img/d7-kerstdiner.jpg"]];
-const FEEST=[{t:"Kerstdiner",photo:"img/d7-kerstdiner.jpg",thumbs:{D7:"img/d7-kerstdiner.jpg"},d:"22 december 2026 · 8 personen · borrel om 19:00, hoofdgerecht om 20:00",q:"Het was geweldig.",
- gangen:[["Borrel",["KERST-VOOR"]],["Hoofdgerecht",["F2"]],["Bijgerechten",["B6","B7","B8","V7"]],["Voor de kinderen",[],"Pasta"],["Dessert",["D7"]]],
- plan:[["De dag ervoor",[["","Vlees aanbraden en afkoelen; porcini-champignonvulling maken"],["","Vlees met citroenrasp, parmaham en vulling strak oprollen in folie, koelkast"],["","Saus maken, zeven en in de koelkast"]]],
- ["Op de dag",[["13:30","Meringue maken en 3 uur bakken op 120 °C; praline maken"],["15:15","Opruimen en tafel dekken, wijn en water koud zetten"],["16:45","Meringue uit de oven, laten afkoelen; chocolade in het nest (2 uur opstijven)"],["17:00","Vlees in bladerdeeg pakken, terug de koelkast in"],["17:30","Gratin de oven in, 180 °C, ± 60 min"],["18:00","Groente en salade klaarmaken, dressing in een potje"],["18:30","Gratin eruit, folie erover; room kloppen, praline nog niet erdoor"],["18:45","Borrelschaal met bietjes en burrata"],["18:55","Oven op 200 °C"],["19:00","Borrel"],["19:15","Wellington met eidooier en de worteltjes de oven in; pastawater op"],["19:35","Pasta koken"],["19:45","Wellington eruit bij kern 50 °C (na ± 30 min), aluminiumfolie erover; gratin terug in de oven op 180 °C; boontjes koken; saus opwarmen"],["19:55","Koude boter door de saus, dressing over de salade"],["20:00","Hoofdgerecht op tafel"],["21:00","Dessert: room in het nest, praline er pas nu door, vijgen erop, warme honing met noten erover"]]]]}];
-const PREF=[];
+const by=Object.fromEntries(R.map(r=>[r.c,r]));
+/* Kaarten op de voorpagina en op de feestpagina, in deze volgorde */
+const UITGELICHT=["D7","F2","V5","T4","D14","F3","D8","D13"];
+const FEEST={"Feesthoofdgerechten":["F2","F3"],"Feestbijgerechten":["B6","B7","B8","V7"],"Feestdesserts":["D7","D8"]};
+const ORDER=["h","v","d","o","l"].filter(k=>R.some(r=>r.cat===k));
+const FROM=Object.fromEntries(ORDER.map(k=>[SLUG[k],k]));
 const ART={
 h:{bg:"#fdbfc8",svg:'<ellipse cx="60" cy="72" rx="44" ry="9" fill="#5e0820" opacity=".4"/><ellipse cx="60" cy="58" rx="46" ry="20" fill="#fff"/><ellipse cx="60" cy="56" rx="32" ry="12" fill="#f3e6e9"/><path d="M40 54c0-10 12-14 20-9 6 4 5 12-2 14-6 2-18 3-18-5Z" fill="#b86a2a"/><path d="M44 50c4-4 10-4 13-1" stroke="#e7a25d" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M58 55l12 3" stroke="#f6eee4" stroke-width="5" stroke-linecap="round"/><g stroke="#2f8f4e" stroke-width="3.5" stroke-linecap="round"><path d="M70 48l14-6"/><path d="M72 53l15-4"/><path d="M73 58l13-1"/></g><circle cx="52" cy="62" r="4" fill="#f4b400"/><circle cx="60" cy="63" r="3.5" fill="#f4b400"/>'},
 v:{bg:"#f8dcc0",svg:'<ellipse cx="60" cy="76" rx="40" ry="7" fill="#7a4b00" opacity=".35"/><path d="M18 46h84c0 20-18 30-42 30S18 66 18 46Z" fill="#fff"/><path d="M18 46h84c0 6-2 11-5 15-10 4-64 4-74 0-3-4-5-9-5-15Z" fill="#000" opacity=".05"/><ellipse cx="60" cy="46" rx="42" ry="9" fill="#2f8f4e"/><circle cx="40" cy="40" r="9" fill="#3fa45f"/><circle cx="58" cy="36" r="10" fill="#2f8f4e"/><circle cx="78" cy="40" r="9" fill="#3fa45f"/><circle cx="48" cy="44" r="6" fill="#e2263f"/><circle cx="72" cy="45" r="5.5" fill="#e2263f"/><circle cx="62" cy="44" r="5" fill="#fff6dc"/><circle cx="46" cy="42" r="1.8" fill="#fff" opacity=".8"/>'},
@@ -595,248 +460,64 @@ o:{bg:"#fdeedd",svg:'<ellipse cx="54" cy="74" rx="38" ry="6" fill="#7a4b00" opac
 l:{bg:"#d42445",svg:'<ellipse cx="60" cy="74" rx="40" ry="6" fill="#000" opacity=".3"/><path d="M22 66l38-38 38 38Z" fill="#f2d4a0"/><path d="M24 62l36-30 36 30-4 4H28Z" fill="#3fa45f"/><path d="M27 60l33-26 33 26-3 3H30Z" fill="#e2263f"/><path d="M30 58l30-22 30 22-3 3H33Z" fill="#ffd36b"/><path d="M33 56l27-20 27 20-2 3H35Z" fill="#f2d4a0"/><path d="M22 68h76v4H22Z" fill="#e9c58b"/>'}
 };
 const artSvg=k=>`<svg viewBox="0 0 120 90" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="120" height="90" fill="${ART[k].bg}"/>${ART[k].svg}</svg>`;
-const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
-const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-const by=Object.fromEntries(R.map(r=>[r.c,r]));
-KR.forEach(r=>by[r.c]=r);
-/* Boodschappenlijst voor bezoekers staat voorlopig uit; op true zetten en de menulink terugplaatsen om hem weer te tonen */
-const LIJST=false;
-let sel=LIJST?load("hbo-sel",[]).filter(c=>by[c]&&!by[c].menu):[];
-let chk=load("hbo-chk",{});
-let favs=load("hbo-fav",null);if(!Array.isArray(favs))favs=R.filter(r=>r.fav).map(r=>r.c);
-favs=favs.filter(c=>by[c]);
-let stars=load("hbo-star",[]).filter(c=>by[c]);
-let eet=load("hbo-eet","18:30");if(!/^\d\d:\d\d$/.test(eet))eet="18:30";
-const isFav=c=>favs.includes(c),isStar=c=>stars.includes(c);
-const HEART='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.8 3.7 4.6 7 4.6c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.3 0 5.5 3.2 4.2 6.6-1.8 4.6-9.2 9.1-9.2 9.1Z"/></svg>';
-const STAR='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m12 3.3 2.6 5.5 6 .8-4.4 4.1 1.1 6L12 16.8l-5.3 2.9 1.1-6-4.4-4.1 6-.8Z"/></svg>';
-const marks=c=>`<span class="marks"><button class="mk fav" data-fav="${c}" aria-pressed="${isFav(c)}" aria-label="${isFav(c)?"Geen favoriet meer":"Markeer als favoriet"}" title="Favoriet">${HEART}</button><button class="mk star" data-star="${c}" aria-pressed="${isStar(c)}" aria-label="${isStar(c)?"Toch niet vandaag":"Vandaag maken"}" title="Vandaag maken">${STAR}</button></span>`;
-let tt=0;const toast=(t,undo)=>{const el=$("#toast");el.textContent=t;if(undo){const b=document.createElement("button");b.textContent="Herstel";b.onclick=()=>{undo();el.textContent="Hersteld";clearTimeout(tt);tt=setTimeout(()=>el.textContent="",2500)};el.appendChild(b)}clearTimeout(tt);tt=setTimeout(()=>el.textContent="",undo?8000:3000)};
-const flip=(a,c)=>a.includes(c)?a.filter(x=>x!==c):[...a,c];
-const redraw=c=>{drawView();if(!$("#dlg").hidden)fill(c)};
-const setFav=c=>{favs=flip(favs,c);save("hbo-fav",favs);redraw(c);toast(isFav(c)?"Bij je favorieten op de hoofdpagina":"Uit je favorieten gehaald")};
-const setStar=c=>{stars=flip(stars,c);save("hbo-star",stars);redraw(c);toast(isStar(c)?"Staat in het menu van vandaag, op de hoofdpagina":"Van vandaag gehaald")};
-const st={only:"",q:"",cq:""};
-let view="home",cat=null;
-const full=r=>!!(r.steps&&r.steps.length);
-const items=r=>(r.ing||[]).filter(x=>!x.startsWith("## "));
-const subsOf=k=>[...new Set(R.filter(r=>r.cat===k).map(r=>r.sub).filter(Boolean))];
 
-{const cn=$("#cnt");if(cn)cn.textContent=R.length;}
-
-const hits=(r,q)=>{if(!q)return true;const hay=[r.c,r.t,r.d,r.sub,CAT[r.cat],...(r.ing||[]),r.src&&r.src[0]].join(" ").toLowerCase();return q.split(/\s+/).every(w=>hay.includes(w))};
-const pic=(r,src)=>{const s=src||(r.photos&&r.photos[0].src);return s?`<img src="${esc(s)}" alt="${esc(r.t)}" loading="lazy"${r.pos?` style="object-position:${esc(r.pos)}"`:""}>`:artSvg(r.cat)};
-let NODATE=false;
-const card=r=>{
-  const on=sel.includes(r.c);
-  const sub=NODATE?(r.d||(r.src?"Recept van "+r.src[0]:"")||(r.meta||"").split(" · ").filter(x=>!/\d{4}|december|januari|kerst|pasen/i.test(x)).slice(0,2).join(" · ")||(r.ing?items(r).length+" ingrediënten":"Binnenkort uitgewerkt")):r.d||(r.src?"Recept van "+r.src[0]:r.status||(r.ing?items(r).length+" ingrediënten":"Binnenkort uitgewerkt"));
-  const tags=[isFav(r.c)?'<span class="tag fav">Favoriet</span>':"",full(r)?'<span class="tag">Uitgewerkt</span>':r.ing?'<span class="tag">Ingrediënten</span>':"",r.src?'<span class="tag">Bronlink</span>':""].join("");
-  return `<article class="card${on?" on":""}"><button class="open" data-open="${r.c}"><span class="pic">${pic(r)}</span><span class="txt"><span class="lab">${esc(r.sub||CAT[r.cat])}</span><span class="ct">${esc(r.t)}</span><span class="cm">${esc(sub)}</span><span class="tags">${tags}</span></span></button>${LIJST?`<button class="pick" data-pick="${r.c}" aria-pressed="${on}" aria-label="${on?"Haal "+r.t+" van de boodschappenlijst":"Zet "+r.t+" op de boodschappenlijst"}" title="Boodschappenlijst">${on?"✓":"+"}</button>`:""}${marks(r.c)}</article>`;
-};
+const aantal=n=>n+(n===1?" recept":" recepten");
+const hits=(r,q)=>{const hay=[r.t,r.d,r.sub,CAT[r.cat],...r.ing,r.src&&r.src[0]].join(" ").toLowerCase();return q.split(/\s+/).every(w=>hay.includes(w))};
+const card=r=>{const p=r.photos&&r.photos[0];
+  return `<article class="card${p?"":" nf"}"><button class="open" data-open="${r.c}"><span class="pic">${p?`<img src="${esc(p.src)}" alt="${esc(r.t)}" loading="lazy"${p.pos?` style="object-position:${esc(p.pos)}"`:""}>`:`<span class="nm"><span>${esc(r.t)}</span></span>`}</span><span class="txt"><span class="ct">${esc(r.t)}</span><span class="cm">${esc(r.d||(r.src?"Recept van "+r.src[0]:r.meta))}</span></span></button></article>`};
 const grid=l=>`<div class="grid">${l.map(card).join("")}</div>`;
+const kies=l=>l.map(c=>by[c]).filter(Boolean);
 
-const drawHome=()=>{
-  if($("#menu"))$("#menu").innerHTML=MENU.map(([c,course,note,ph])=>`<button class="course" data-open="${c}"><span class="cp">${pic(by[c],ph)}</span><span class="cx"><small>${esc(course)}</small><b>${esc(by[c].t)}</b><span class="n2">${esc(note)}</span></span></button>`).join("");
-  $("#tiles").innerHTML=ORDER.map(k=>{const n=R.filter(r=>r.cat===k).length,s=subsOf(k);return `<a class="tile" href="#${SLUG[k]}">${artSvg(k)}<div><b>${esc(CAT[k])}</b><span>${n} recepten${s.length?" · "+s.length+" groepen":""}</span></div></a>`}).join("");
-  const fl=R.filter(r=>isFav(r.c));
-  $("#favs").innerHTML=fl.map(card).join("");
-  $("#fhint").innerHTML=fl.length?`Tik op het ${HEART} om een recept toe te voegen of weg te halen, en op de ${STAR} om het vandaag te maken.`:`Nog geen favorieten. Tik op het ${HEART} bij een recept, dan komt het hier te staan.`;
-  drawToday();
-  const q=st.q;
-  $("#homemain").hidden=!!q;$("#results").hidden=!q;
-  if(q){
-    const f=R.filter(r=>hits(r,q));
-    $("#results").innerHTML=f.length?ORDER.map(k=>{const g=f.filter(r=>r.cat===k);return g.length?`<h2 class="g">${esc(CAT[k])} <small>${g.length}</small></h2>`+grid(g):""}).join(""):`<p class="none">Niets gevonden voor ‘${esc(q)}’.</p>`;
-  }
-};
+let view="",cat=null,last=null;
+const zoek=()=>{const q=$("#q").value.trim().toLowerCase();
+  $("#homemain").hidden=!!q;$("#results").hidden=!q;if(!q)return;
+  const f=R.filter(r=>hits(r,q));
+  $("#results").innerHTML=f.length?ORDER.map(k=>{const g=f.filter(r=>r.cat===k);return g.length?`<h2 class="g">${esc(CAT[k])} <small>${g.length}</small></h2>`+grid(g):""}).join(""):`<p class="none">Niets gevonden voor ‘${esc(q)}’.</p>`};
 const drawCat=()=>{
-  const k=cat,all=R.filter(r=>r.cat===k),s=subsOf(k);
-  $("#ctitle").textContent=CAT[k];
-  $("#cdesc").textContent=all.length+" recepten"+(s.length?": "+s.join(", ").replace(/, ([^,]*)$/," en $1")+".":". Favorieten die al eerder gemaakt zijn.");
-  $("#cart").innerHTML=artSvg(k);
-  document.querySelectorAll("[data-only]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.only===st.only));
-  const f=all.filter(r=>(st.only!=="full"||full(r))&&(st.only!=="fav"||isFav(r.c))&&(st.only!=="link"||r.src)&&hits(r,st.cq));
-  const groups=s.length?s.map(x=>[x,f.filter(r=>r.sub===x)]).filter(g=>g[1].length):[["",f]];
-  $("#jump").innerHTML=s.length>1?groups.map((g,i)=>`<button data-jump="g${i}">${esc(g[0])} · ${g[1].length}</button>`).join(""):"";
-  $("#jump").hidden=!(s.length>1&&f.length);
-  $("#list").innerHTML=f.length?groups.map((g,i)=>(g[0]?`<h2 class="g" id="g${i}">${esc(g[0])} <small>${g[1].length}</small></h2>`:"")+grid(g[1])).join(""):`<p class="none">Niets gevonden in deze categorie. Probeer een ander woord of zet de filter uit.</p>`;
-  if(!s.length&&f.length)$("#list").firstChild.style.marginTop="8px";
-  const i=ORDER.indexOf(k),p=ORDER[(i+4)%5],n=ORDER[(i+1)%5];
-  $("#next").innerHTML=`<a href="#${SLUG[p]}">← ${esc(CAT[p])}</a><a href="#${SLUG[n]}">${esc(CAT[n])} →</a>`;
-};
-const ckb=(key,txt)=>`<label class="ck${chk[key]?" on":""}"><input type="checkbox" id="k-${key}" data-k="${key}"${chk[key]?" checked":""}><span>${esc(txt)}</span></label>`;
-const drawShop=()=>{
-  $("#shop").innerHTML=sel.length?sel.map(c=>{
-    const r=by[c];
-    const body=r.ing?r.ing.map((x,i)=>x.startsWith("## ")?`<h4>${esc(x.slice(3))}</h4>`:ckb(c+"-"+i,x)).join(""):`<p class="note">${r.src?`Nog geen ingrediëntenlijst hier. Kijk bij <a href="${esc(r.src[1])}">${esc(r.src[0])}</a>.`:"Dit recept wordt binnenkort uitgewerkt."}</p>`;
-    return `<div class="box"><h3><a href="#${c.toLowerCase()}">${esc(r.t)}</a><button class="rm" data-pick="${c}">Weg</button></h3>${body}</div>`;
-  }).join(""):`<div class="empty">Nog niets gekozen. Tik op <b>+</b> bij een recept en de ingrediënten verschijnen hier.</div>`;
-  $("#std").innerHTML="<h3>Standaard boodschappen</h3>"+Object.entries(STD).map(([g,l])=>`<h4>${esc(g)}</h4>`+l.map((x,i)=>ckb("s-"+g.replace(/\W/g,"")+"-"+i,x)).join("")).join("");
-  $("#week").innerHTML=`<h3>${esc(WEEK.t)}</h3><p class="note">${esc(WEEK.d)}</p>`+WEEK.g.map((g,gi)=>`<h4>${esc(g[0])}<small data-g="${gi}"></small></h4>`+g[1].map((x,i)=>ckb(wk(gi,i),x)).join("")).join("");
-  progress();
-};
-const progress=()=>{
-  const all=[...document.querySelectorAll("#week [data-k], #shop [data-k]")],n=all.filter(x=>x.checked).length,left=all.length-n;
-  $("#left").textContent=left?"Nog "+left+" te halen":"Alles in huis";
-  $("#done").textContent=n+" van "+all.length+" afgevinkt";
-  $("#fillbar").style.width=(all.length?Math.round(n/all.length*100):0)+"%";
-  WEEK.g.forEach((g,gi)=>{const s=document.querySelector(`[data-g="${gi}"]`);if(s)s.textContent=g[1].filter((x,i)=>chk[wk(gi,i)]).length+"/"+g[1].length});
-  applyHide();
-};
-const applyHide=()=>{
-  const labels=[...document.querySelectorAll("#v-shop label.ck")];
-  let n=0;
-  labels.forEach(l=>{const on=l.querySelector("input").checked;l.classList.toggle("on",on);if(on)n++;l.hidden=!!hide&&on});
-  document.querySelectorAll("#v-shop .box h4").forEach(h=>{
-    let el=h.nextElementSibling,any=false,cnt=0;
-    while(el&&el.tagName==="LABEL"){cnt++;if(!el.hidden)any=true;el=el.nextElementSibling}
-    let tag=h.querySelector(".allin");
-    if(cnt&&!any){if(!tag){tag=document.createElement("small");tag.className="allin";h.appendChild(tag)}tag.textContent="alles in huis"}else if(tag)tag.remove();
-  });
-  const b=$("#hide");
-  b.setAttribute("aria-pressed",!!hide);
-  b.textContent=hide?"Toon afgevinkt ("+n+")":"Verberg afgevinkt";
-};
-let hide=load("hbo-hide",false);
-const setHide=()=>{$("#v-shop").classList.toggle("hide",!!hide);applyHide()};
-const drawPref=()=>{const cls={Favoriet:"f","Minder favoriet":"m","Niet gewild":"n"};$("#pref").innerHTML=PREF.map(p=>`<tr><td><b>${esc(p[0])}</b></td><td><span class="j ${cls[p[1]]}">${esc(p[1])}</span></td><td>${esc(p[2])}</td><td>${esc(p[3])}</td></tr>`).join("")};
-const counts=()=>{
-  const n=sel.length;
-  const nn=$("#navn");if(nn){nn.hidden=!n;nn.textContent=n}
-  $("#bar").hidden=!n||view==="shop"||!$("#dlg").hidden;
-  $("#bn").textContent=n+(n===1?" recept":" recepten")+" gekozen";
-};
-const FE={"Feesthoofdgerechten":["F2","F3","F1"],"Feestbijgerechten":["B6","B7","B8","B5","V7"],"Feestdesserts":["D7","D8"]};
-const drawFeest=()=>{
-  $("#fhero").innerHTML="";
-  const n=stars.length;
-  NODATE=true;const body=Object.entries(FE).map(([g,cs])=>{const l=cs.map(c=>by[c]).filter(Boolean);return l.length?`<h2 class="g">${esc(g)}</h2>`+grid(l):""}).join("");NODATE=false;
-  $("#feest").innerHTML=body+`<div class="fbar"${n?"":" hidden"}><span>${STAR}<b>${n}</b> ${n===1?"gerecht":"gerechten"} in je menu</span><a class="pill pkl" href="#home" data-tomenu>Bekijk menu en draaiboek</a></div>`;
-};
-const mins=s=>{let t=0;String(s).replace(/(\d+)(?:\s*[–-]\s*(\d+))?\s*(min|uur)/g,(m,a,b,u)=>{const v=+(b||a);t+=u==="uur"?v*60:v;return m});return t};
-const dur=r=>{let m=r.meta?mins(r.meta):0;if(!m&&r.steps)m=Math.min(mins(r.steps.join(" ")),360);if(!m)m={h:40,v:15,d:30,o:15,l:20}[r.cat]||30;return Math.max(10,Math.round(m/5)*5)};
-const hm=t=>{t=((t%1440)+1440)%1440;return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")};
-const r5=t=>Math.round(t/5)*5;
-const gangOf=r=>r.cat==="v"?"voor":r.cat==="d"?"na":"hoofd";
-const GANG={voor:"Voorgerecht of borrel",hoofd:"Hoofdgerecht",na:"Dessert"};
-const TINT=["#d42445","#2f8f4e","#c46a1c","#6b3a2a","#8a4fbf","#b0102f","#2b7a78"];
-const planToday=()=>{
-  const [H,Mi]=eet.split(":").map(Number),T=H*60+Mi;
-  const L=stars.map(c=>by[c]).filter(Boolean),hasV=L.some(r=>gangOf(r)==="voor"),hasH=L.some(r=>gangOf(r)==="hoofd");
-  const serve={voor:T,hoofd:hasV?T+30:T,na:(hasV?T+30:T)+(hasH?60:0)};
-  const rows=[],col={};L.forEach((r,i)=>col[r.c]=TINT[i%TINT.length]);
-  const sched=(r,end)=>{const d=dur(r),st=r5(end-d);
-    if(full(r)){const day=r.steps;const w=day.map(x=>Math.max(5,Math.min(mins(x),240))),W=w.reduce((a,b)=>a+b,0),tot=Math.max(end-st,W);let t=end-W;day.forEach((x,i)=>{rows.push({t:r5(t),r,x});t+=w[i]});return end-tot}
-    else rows.push({t:st,r,x:"Begin met "+r.t+(r.src?". De bereiding staat bij "+r.src[0]+".":r.ing?". Ingrediënten staan in het recept.":".")});
-    return st};
-  let first=null;
-  L.filter(r=>gangOf(r)!=="na").forEach(r=>{const s=sched(r,serve[gangOf(r)]);first=first===null?s:Math.min(first,s)});
-  L.filter(r=>gangOf(r)==="na").forEach(r=>{const d=dur(r);const end=(d<=20||first===null)?serve.na:first-15;sched(r,end)});
-  const any=L.length;
-  if(any){const st=Math.min(...rows.map(x=>x.t));rows.push({t:r5(Math.min(st,T)-15),x:"Opruimen, recepten doorlezen en alles klaarzetten"});rows.push({t:first===null?T-20:r5(first-10),x:"Tafel dekken"})}
-  ["voor","hoofd","na"].forEach(g=>{if(L.some(r=>gangOf(r)===g))rows.push({t:serve[g],x:GANG[g]+" op tafel",serve:1})});
-  rows.sort((a,b)=>a.t-b.t||(a.serve?1:0)-(b.serve?1:0));
-  return {L,rows,col};
-};
-const drawToday=()=>{
-  const sec=$("#today");if(!sec)return;
-  const none=!stars.length;
-  $("#tfull").hidden=none;$("#tact").hidden=none;$("#tempty").hidden=!none;
-  if(none){
-    const qp=R.filter(r=>isFav(r.c)).slice(0,8);
-    $("#tsub").textContent="Nog niets gekozen voor vandaag. Tik op de ster bij een recept en je menu verschijnt hier, met een draaiboek dat terugrekent vanaf je eettijd.";
-    $("#tempty").innerHTML=(qp.length?`<h3>Snel kiezen uit je favorieten</h3><div class="qp">${qp.map(r=>`<button data-star="${r.c}" type="button">${STAR}${esc(r.t.length>40?r.t.slice(0,38)+"…":r.t)}</button>`).join("")}</div>`:"")+`<a class="pill pkl" href="#feestmenus">Of kies een feestmenu</a>`;
-    return}
-  const {L,rows,col}=planToday();
-  $("#eet").value=eet;
-  $("#tsub").textContent=L.length+(L.length===1?" recept":" recepten")+" met een ster. Het draaiboek rekent terug vanaf je eettijd met de bereidingstijd van elk recept; de tijden zijn een schatting. Tik op een recept om het te openen.";
-  $("#tgang").innerHTML=["voor","hoofd","na"].map(g=>{const l=L.filter(r=>gangOf(r)===g);return l.length?`<h3>${esc(GANG[g])}</h3>`+l.map(r=>`<button data-open="${r.c}"><span class="gt">${pic(r)}</span><span class="gn">${esc(r.t)}<br><small style="font:400 14px 'Varela Round',sans-serif;color:var(--mute)">± ${dur(r)} min</small></span><span class="unstar" data-star="${r.c}" role="button" tabindex="0" aria-label="Haal ${esc(r.t)} van vandaag">${STAR}</span></button>`).join(""):""}).join("");
-  $("#tplan").innerHTML="<h3>Draaiboek</h3><ol>"+rows.map(x=>`<li${x.serve?' class="serve"':""}><b>${hm(x.t)}</b><span>${x.r?`<i class="who" style="background:${col[x.r.c]}">${esc(x.r.t.length>26?x.r.t.slice(0,24)+"…":x.r.t)}</i>`:""}${esc(x.x)}</span></li>`).join("")+"</ol>";
-};
-const drawView=()=>{if(view==="feest")drawFeest();if(view==="home")drawHome();else if(view==="cat")drawCat();else if(view==="shop")drawShop();counts()};
-
-const toggle=c=>{sel=sel.includes(c)?sel.filter(x=>x!==c):[...sel,c];save("hbo-sel",sel);drawView();if(!$("#dlg").hidden)fill(c)};
-const fill=c=>{
-  const r=by[c],on=sel.includes(c);
-  let h=(r.photos?`<div class="gal${r.photos.length>1?" many":""}">${r.photos.map(p=>`<figure><img src="${esc(p.src)}" alt="${esc(r.t)}"><figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div>`:"")+`${r.badge?`<span class="k">${esc(r.badge)}</span>`:""}<span class="kc">${esc(r.label||CAT[r.cat])}${r.sub?" · "+esc(r.sub):""}</span><h2 id="dt">${esc(r.t)}</h2>`;
-  if(r.meta)h+=`<p class="meta">${esc(r.meta)}</p>`;
-  if(r.status)h+=`<p class="stat">${esc(r.status)}</p>`;
-  if(r.d&&!r.ing)h+=`<p>${esc(r.d)}</p>`;
-  if(r.ing)h+="<h3>Ingrediënten</h3><ul>"+r.ing.map(x=>x.startsWith("## ")?`<li class="gh">${esc(x.slice(3))}</li>`:`<li>${esc(x)}</li>`).join("")+"</ul>";
-  if(full(r))h+="<h3>Bereiding</h3><ol>"+r.steps.map(s=>`<li>${esc(s)}</li>`).join("")+"</ol>";
-  if(r.tip)h+=`<p class="tip">${esc(r.tip)}</p>`;
-  if(r.pit)h+="<h3>Valkuilen</h3><ul>"+r.pit.map(s=>`<li>${esc(s)}</li>`).join("")+"</ul>";
-  {const fb=(r.fb||[]).filter(s=>!/nog in te vullen/i.test(s));if(fb.length)h+="<h3>Onze ervaring</h3><ul>"+fb.map(s=>`<li>${esc(s)}</li>`).join("")+"</ul>";}
-  if(!full(r))h+=`<p class="tip">${r.ing?"De bereiding volgt binnenkort.":(r.src?"De volledige bereiding vind je bij de bron.":"Dit recept wordt binnenkort uitgewerkt.")}</p>`;
-  h+=`<div class="row"><button class="btn alt mkb" data-fav="${c}" aria-pressed="${isFav(c)}">${HEART}${isFav(c)?"Favoriet":"Maak favoriet"}</button><button class="btn alt mkb" data-star="${c}" aria-pressed="${isStar(c)}">${STAR}${isStar(c)?"Staat op vandaag":"Vandaag maken"}</button></div><div class="row" style="margin-top:10px">${!LIJST?"":r.menu?`<a class="btn" href="#boodschappen">Naar de boodschappenlijst</a>`:`<button class="btn" data-pick="${c}">${on?"Van de boodschappenlijst halen":"Op de boodschappenlijst"}</button>`}${r.src?`<a class="btn alt" href="${esc(r.src[1])}">Origineel bij ${esc(r.src[0])} ↗</a>`:""}</div>`;
-  $("#db").innerHTML=h;
-};
-let last=null;
-const openR=c=>{last=document.activeElement;fill(c);$("#dlg").hidden=false;document.body.style.overflow="hidden";$("#dx").focus();counts()};
-const viewHash=()=>view==="cat"?SLUG[cat]:view==="shop"?"boodschappen":view==="pref"?"voorkeuren":view==="feest"?"feestmenus":"home";
-const closeR=()=>{if($("#dlg").hidden)return;$("#dlg").hidden=true;document.body.style.overflow="";history.replaceState(null,"","#"+viewHash());counts();if(last&&last.focus)last.focus()};
-const show=(v,k)=>{
-  const changed=v!==view||k!==cat;
-  view=v;cat=k||null;
-  document.body.classList.toggle("onhome",v==="home");
-  ["home","cat","shop","pref","feest"].forEach(x=>$("#v-"+x).hidden=x!==v);
-  const h=viewHash();
-  document.querySelectorAll("#nav a").forEach(a=>a.getAttribute("href")==="#"+h?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
-  if(changed){st.only="";st.cq="";$("#cq").value="";document.title=(v==="home"?"":(v==="cat"?CAT[k]:v==="shop"?"Boodschappen":v==="feest"?"Feestmenu's":"Voorkeuren")+" · ")+"Haagse Bluf";scrollTo(0,0);const cur=$("#nav [aria-current]");if(cur)cur.scrollIntoView({block:"nearest",inline:"center"})}
-  drawView();
-};
+  const all=R.filter(r=>r.cat===cat),q=$("#cq").value.trim().toLowerCase(),f=q?all.filter(r=>hits(r,q)):all,s=[...new Set(f.map(r=>r.sub||""))];
+  $("#ctitle").textContent=CAT[cat];$("#cdesc").textContent=aantal(all.length);$("#cart").innerHTML=artSvg(cat);
+  $("#cq").closest(".tools").hidden=all.length<6;
+  $("#jump").hidden=s.length<3;$("#jump").innerHTML=s.map((x,i)=>`<button data-jump="g${i}">${esc(x)}</button>`).join("");
+  $("#list").innerHTML=f.length?s.map((x,i)=>(x?`<h2 class="g" id="g${i}">${esc(x)}</h2>`:"")+grid(f.filter(r=>(r.sub||"")===x))).join(""):`<p class="none">Niets gevonden. Probeer een ander woord.</p>`;
+  const i=ORDER.indexOf(cat),n=ORDER.length,a=ORDER[(i+n-1)%n],b=ORDER[(i+1)%n];
+  $("#next").innerHTML=`<a href="#${SLUG[a]}">← ${esc(CAT[a])}</a><a href="#${SLUG[b]}">${esc(CAT[b])} →</a>`};
+const fill=r=>{const lijst=(t,l)=>l?`<h3>${t}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
+  $("#db").innerHTML=(r.photos?`<div class="gal${r.photos.length>1?" many":""}">${r.photos.map(p=>`<figure><img src="${esc(p.src)}" alt="${esc(r.t)}"><figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div>`:"")
+  +`<span class="kc">${esc(CAT[r.cat])}</span><h2 id="dt">${esc(r.t)}</h2><p class="meta">${esc(r.meta)}</p>`
+  +"<h3>Ingrediënten</h3><ul>"+r.ing.map(x=>x.startsWith("## ")?`<li class="gh">${esc(x.slice(3))}</li>`:`<li>${esc(x)}</li>`).join("")+"</ul>"
+  +"<h3>Bereiding</h3><ol>"+r.steps.map(x=>`<li>${esc(x)}</li>`).join("")+"</ol>"
+  +(r.tip?`<p class="tip">${esc(r.tip)}</p>`:"")+lijst("Valkuilen",r.pit)+lijst("Uit de praktijk",r.fb)
+  +(r.src?`<div class="row"><a class="btn alt" rel="noopener" href="${esc(r.src[1])}">Origineel bij ${esc(r.src[0])} ↗</a></div>`:"")};
+const hashNu=()=>view==="cat"?SLUG[cat]:view==="feest"?"feestgerechten":"home";
+const dicht=()=>{$("#dlg").hidden=true;document.body.style.overflow=""};
+const closeR=()=>{if($("#dlg").hidden)return;dicht();history.replaceState(null,"","#"+hashNu());if(last&&last.focus)last.focus()};
+const show=(v,k=null)=>{
+  if(v===view&&k===cat)return;
+  view=v;cat=k;document.body.classList.toggle("onhome",v==="home");
+  ["home","cat","feest"].forEach(x=>$("#v-"+x).hidden=x!==v);
+  $("#cq").value="";if(v==="cat")drawCat();
+  document.title=(v==="cat"?CAT[k]+" · ":v==="feest"?"Feestgerechten · ":"")+"Haagse Bluf";
+  document.querySelectorAll("#nav a").forEach(a=>a.getAttribute("href")==="#"+hashNu()?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  scrollTo(0,0);const cur=$("#nav [aria-current]");if(cur)cur.scrollIntoView({block:"nearest",inline:"center"})};
 const route=()=>{
-  const h=location.hash.slice(1).toLowerCase(),c=h.toUpperCase();
-  if(by[c]){if(view==="home"&&!$("#v-home").dataset.seen)by[c].menu?show("feest"):show("cat",by[c].cat);openR(c);return}
-  if(!$("#dlg").hidden){$("#dlg").hidden=true;document.body.style.overflow=""}
+  const h=location.hash.slice(1).toLowerCase(),r=by[h.toUpperCase()];
+  if(r){if(!view)show("cat",r.cat);last=document.activeElement;fill(r);$("#dlg").hidden=false;$("#dlg .sheet").scrollTop=0;document.body.style.overflow="hidden";$("#dx").focus();return}
+  dicht();
   if(FROM[h])show("cat",FROM[h]);
-  else if(LIJST&&h==="boodschappen")show("shop");
-  else if(h==="feestmenus")show("feest");
-  else if(h==="over"){show("home");setTimeout(()=>{const o=document.getElementById("over");if(o)o.scrollIntoView()},0)}
-  else show("home");
-  $("#v-home").dataset.seen=1;
-};
+  else if(h==="feestgerechten"||h==="feestmenus")show("feest");
+  else{show("home");if(h==="over")setTimeout(()=>$("#over").scrollIntoView(),0)}};
 
+$("#tiles").innerHTML=ORDER.map(k=>`<a class="tile" href="#${SLUG[k]}">${artSvg(k)}<div><b>${esc(CAT[k])}</b><span>${aantal(R.filter(r=>r.cat===k).length)}</span></div></a>`).join("");
+$("#uit").innerHTML=kies(UITGELICHT).map(card).join("");
+$("#feest").innerHTML=Object.entries(FEEST).map(([g,l])=>`<h2 class="g">${esc(g)}</h2>`+grid(kies(l))).join("");
 document.addEventListener("click",e=>{
-  const tm=e.target.closest("[data-tomenu]");if(tm){e.preventDefault();location.hash="home";setTimeout(()=>{const t=$("#today");if(t)t.scrollIntoView({behavior:"smooth"})},60);return}
-  const fv=e.target.closest("[data-fav]");if(fv){e.preventDefault();setFav(fv.dataset.fav);return}
-  const sr=e.target.closest("[data-star]");if(sr){e.preventDefault();setStar(sr.dataset.star);return}
-  const p=e.target.closest("[data-pick]");if(p){toggle(p.dataset.pick);return}
-  const o=e.target.closest("[data-open]");if(o){$("#v-home").dataset.seen=1;location.hash=o.dataset.open.toLowerCase();return}
-  const on=e.target.closest("[data-only]");if(on){st.only=st.only===on.dataset.only?"":on.dataset.only;drawCat();return}
+  const o=e.target.closest("[data-open]");if(o){location.hash=o.dataset.open.toLowerCase();return}
   const j=e.target.closest("[data-jump]");if(j){const t=document.getElementById(j.dataset.jump);if(t)t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});return}
-  if(e.target===$("#dlg")||e.target===$("#dx"))closeR();
-});
-document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;if(e.target.checked)chk[k]=1;else delete chk[k];save("hbo-chk",chk);e.target.closest(".ck").classList.toggle("on",e.target.checked);progress()});
-$("#hide").addEventListener("click",()=>{hide=!hide;save("hbo-hide",hide);setHide();if(hide&&!document.querySelector("#v-shop label.ck.on"))say("Nog niets afgevinkt: vink eerst iets aan")});
+  if(e.target===$("#dlg")||e.target===$("#dx"))closeR()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeR()});
-$("#eet").addEventListener("change",e=>{if(/^\d\d:\d\d$/.test(e.target.value)){eet=e.target.value;save("hbo-eet",eet);drawToday()}});
-$("#tshop").addEventListener("click",()=>{const add=stars.filter(c=>!sel.includes(c)&&!by[c].menu);sel=[...sel,...add];save("hbo-sel",sel);counts();toast(add.length?add.length+(add.length===1?" recept":" recepten")+" op de boodschappenlijst gezet":"Staat al op de boodschappenlijst")});
-$("#tclr").addEventListener("click",()=>{const was=stars;stars=[];save("hbo-star",stars);drawView();toast("Sterren gewist",()=>{stars=was;save("hbo-star",stars);drawView()})});
-document.addEventListener("keydown",e=>{const u=e.target.closest&&e.target.closest(".unstar");if(u&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.stopPropagation();setStar(u.dataset.star)}},true);
-$("#q").addEventListener("input",e=>{st.q=e.target.value.trim().toLowerCase();drawHome()});
-$("#cq").addEventListener("input",e=>{st.cq=e.target.value.trim().toLowerCase();drawCat()});
-addEventListener("hashchange",route);
-
-const say=t=>{$("#msg").textContent=t;clearTimeout(mt);mt=setTimeout(()=>{$("#msg").textContent=""},3000)};
-$("#copy").addEventListener("click",()=>{
-  const out=["Boodschappen Haagse Bluf"];
-  const w=[];WEEK.g.forEach((g,gi)=>g[1].forEach((x,i)=>{if(!chk[wk(gi,i)])w.push("- "+x)}));
-  if(w.length)out.push("",WEEK.t,...w);
-  sel.forEach(c=>{const r=by[c];const l=(r.ing||[]).map((x,i)=>[x,c+"-"+i]).filter(([x,k])=>!x.startsWith("## ")&&!chk[k]).map(([x])=>"- "+x);out.push("",r.t,...(l.length?l:[r.ing?"- alles in huis":"- nog geen ingrediëntenlijst"]))});
-  const s=[];Object.entries(STD).forEach(([g,l])=>l.forEach((x,i)=>{if(!chk["s-"+g.replace(/\W/g,"")+"-"+i])s.push("- "+x+" ("+g+")")}));
-  if(s.length)out.push("","Standaard",...s);
-  try{navigator.clipboard.writeText(out.join("\n")).then(()=>say("Gekopieerd"),()=>say("Kopiëren lukte niet"))}catch(e){say("Kopiëren lukte niet")}
-});
-let prev=null,mt=0;
-$("#clr").addEventListener("click",()=>{prev=chk;chk={};save("hbo-chk",chk);drawShop();$("#msg").innerHTML='Vinkjes gewist <button class="rm" id="undo">Herstel</button>';clearTimeout(mt);mt=setTimeout(()=>{$("#msg").textContent=""},8000)});
-$("#msg").addEventListener("click",e=>{if(e.target.id==="undo"&&prev){chk=prev;prev=null;save("hbo-chk",chk);drawShop();$("#msg").textContent="Hersteld"}});
-
-addEventListener("claude:export",e=>view==="shop"?e.detail.setRows("#week",WEEK.g.flatMap((g,gi)=>g[1].map((x,i)=>({Lijst:WEEK.t,Groep:g[0],Item:x,Afgevinkt:chk[wk(gi,i)]?"ja":""})))):e.detail.setRows(view==="cat"?"#list":"#tiles",R.map(r=>({Nummer:r.c,Recept:r.t,Categorie:CAT[r.cat],Groep:r.sub||"",Omschrijving:r.d||r.meta||"",Ingrediënten:(r.ing||[]).join("; "),Bereiding:(r.steps||[]).join(" "),Bron:r.src?r.src[0]+" "+r.src[1]:"","Op de lijst":sel.includes(r.c)?"ja":""}))));
-
-drawPref();route();
+$("#q").addEventListener("input",zoek);$("#cq").addEventListener("input",drawCat);
+addEventListener("hashchange",route);route();
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
